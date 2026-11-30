@@ -1,0 +1,95 @@
+"""Exclusive actual SQL storage campaign, never a QA/provider/application run."""
+from pathlib import Path
+import json
+import subprocess
+import sys
+import time
+import traceback
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path[:0] = [str(ROOT), str(ROOT / 'spikes/s2')]
+from local import command, inventory, read_config, start
+from runtime_candidate.common import canonical, require, sha
+from runtime_candidate.database import stop_database
+from spikes.p4d_g1.lifecycle import finish
+
+
+def status():
+    cfg = read_config(False)
+    try:
+        command('pg_ctl', '-D', cfg['data'], 'status')
+    except subprocess.CalledProcessError as exc:
+        require(exc.returncode == 3, 'E_UNRESOLVED')
+        return 'STOPPED'
+    read_config(True)
+    return 'RUNNING'
+
+
+def pins():
+    paths = set()
+    for name in ('runtime_ra1', 'spikes/p4d_ra1_s1', 'runtime_candidate', 'qa_core', 'spikes/s6b', 'spikes/s2'):
+        paths.update(p for p in (ROOT / name).glob('*') if p.suffix in ('.py', '.sql', '.json'))
+    paths.update(ROOT / p for p in ('docs/P4D-RA1-PROTOCOL.md', 'spikes/p4d_g1/lifecycle.py'))
+    return {p.relative_to(ROOT).as_posix(): sha(p.read_bytes()) for p in sorted(paths)}
+
+
+def main():
+    require(len(sys.argv) == 2)
+    name = sys.argv[1]
+    require(Path(name).name == name and name.startswith('s1-20261130-r') and name.endswith('.json'))
+    destination = ROOT / 'docs/ra1-s1-results' / name
+    require(not destination.exists(), 'E_CONFLICT')
+    workspace = ROOT / '.cache/p4d_g1' / ('ra1-' + destination.stem)
+    require(workspace.resolve().parent == (ROOT / '.cache/p4d_g1').resolve(), 'E_INPUT')
+    workspace.mkdir(exist_ok=False)
+    evidence = {'version': 'ra1-s1-evidence-1.0.0', 'status': 'RUNNING',
+        'scope': 'storage foundation only; no complete RA1 gateway/API/integration gate',
+        'classification': 'synthetic_only', 'baseline': subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT).decode().strip(),
+        'budget': {'maxStorageGroups': 12, 'workAdmissionDeadlineSeconds': 180, 'childTimeoutSeconds': 25,
+                   'statementTimeoutSeconds': 15, 'cleanupOuterTimeoutSeconds': 260,
+                   'automaticRetries': 0, 'applicationOperations': 0, 'qaModelInvocations': 0},
+        'checks': {}, 'inputsBefore': pins(), 'workspace': str(workspace)}
+    cases = None
+    attempted = False
+    begin = time.monotonic()
+    try:
+        evidence['preflight'] = inventory()
+        require(evidence['preflight']['toolchainReady'], 'E_DEPENDENCY')
+        cfg = read_config(False)
+        evidence['cluster'] = {'kind': cfg['kind'], 'dataPath': cfg['data'],
+                               'markerSha256': sha(cfg['marker'].encode()), 'database': cfg['database']}
+        evidence['databaseBefore'] = status()
+        require(evidence['databaseBefore'] == 'STOPPED', 'E_UNRESOLVED')
+        sys.path.insert(0, str(ROOT / 'spikes/s6b'))
+        from preflight_b import inventory as identity_inventory
+        evidence['identityPreflight'] = identity_inventory()
+        require(evidence['identityPreflight']['ready'], 'E_DEPENDENCY')
+        from runtime_ra1.storage import compatibility
+        evidence['compatibility'] = compatibility()
+        from .cases import Cases  # All import prerequisites checked before DB start.
+        plan = {'baseline': evidence['baseline'], 'inputs': evidence['inputsBefore'],
+                'cluster': evidence['cluster'], 'budget': evidence['budget'], 'workspace': str(workspace)}
+        with (workspace / 'pre-effect-plan.json').open('xb') as stream:
+            stream.write(canonical(plan))
+        attempted = True
+        start()
+        cases = Cases(workspace, evidence['checks'], begin + 180)
+        evidence['actualScope'] = cases.run()
+        require(len(evidence['checks']) == 12 and time.monotonic() - begin < 180, 'E_BUDGET')
+        evidence['status'] = 'PASS'
+    except Exception as exc:
+        evidence.update(status='ERROR', errorType=type(exc).__name__, diagnostic=traceback.format_exc())
+    finally:
+        finish(evidence, attempted=attempted, close=lambda: cases.close() if cases else None,
+               pins=pins, observe=status, stop=stop_database)
+    evidence['elapsedSeconds'] = time.monotonic() - begin
+    with destination.open('xb') as stream:
+        stream.write(canonical(evidence) + b'\n')
+    print(json.dumps({'status': evidence['status'], 'groups': len(evidence['checks']),
+                     'seconds': evidence['elapsedSeconds'], 'databaseStopped': evidence.get('databaseStopped'),
+                     'diagnostic': evidence.get('diagnostic')}, indent=2))
+    return 0 if evidence['status'] == 'PASS' else 2
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

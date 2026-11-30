@@ -1,0 +1,80 @@
+{
+  "version": "ra1-s1-review-1.0.0",
+  "status": "DONE",
+  "verdict": "CLEAN",
+  "scope": "storage foundation S1 only, not complete RA1 A01/A02 or I/A acceptance",
+  "baseline": "6ba8f15c5e6b89c2b449effec8c20c66ea337800",
+  "reviewer": {
+    "agent": "/root/review_ra1",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "high",
+    "independent": true
+  },
+  "rounds": [
+    {
+      "round": "draft/source R1",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "RA1S1-R001",
+        "RA1S1-R002"
+      ]
+    },
+    {
+      "round": "R2 code and actual evidence",
+      "verdict": "CODE_CLEAN_PACKAGE_PENDING",
+      "closedFindingIds": [
+        "RA1S1-R001",
+        "RA1S1-R002"
+      ],
+      "evidence": "Independent63 sourcepins match,12storagegroupsPASS,DBSTOPPED;finalpackagepending"
+    },
+    {
+      "round": "Final full-package R2",
+      "verdict": "CLEAN",
+      "snapshot": "snapshot-r2.json",
+      "sha256": "e3df7e1f09325be78d677cf7984130ecf06f440b5448c6668baf2588be7fe09c",
+      "closedFindingIds": [
+        "RA1S1-R001",
+        "RA1S1-R002"
+      ],
+      "newOrReopenedFindings": [],
+      "evidence": "Independent read-only verifier exit0 PASS/MATCH; actual R2 12/12 groups63pins/DBSTOPPED;99regressionPASS0failure/error/skip;14links;851baseline848same+3bytepreservingedits"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RA1S1-R001",
+      "severity": "high",
+      "problem": "ValueError catch remaps bounded Error codes; malformed marker can escape shape guard; broad DB wrapper changes caller errors",
+      "fix": "Preserve Error codes; exact marker validation; narrow guard DB translation plus driver dependency errors; S05/S07/S11/S12 regressions",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S1-R002",
+      "severity": "medium",
+      "problem": "Identity imports after DB start; declared budget unclear",
+      "fix": "Identity/compatibility/Cases preflight before DB; explicit case-group admission checks, separate statement/child/cleanup budgets; DBstart not a hard180s deadline",
+      "status": "CLOSED"
+    }
+  ],
+  "runtimeAcceptanceCasesExecuted": 0,
+  "runtimeAcceptanceCasesNotRun": 27,
+  "fullP4D": "OPEN",
+  "productMilestones": "7/12",
+  "humanDecision": "pending",
+  "gitActions": "none",
+  "currentSnapshot": "snapshot-r2.json",
+  "captureHistory": [
+    {
+      "path": "snapshot-r1.json",
+      "status": "PASS",
+      "note": "Superseded after fixing Python invalid-escape warning in verifier only; actual campaign source unchanged"
+    }
+  ],
+  "finalSnapshot": {
+    "path": "snapshot-r2.json",
+    "sha256": "e3df7e1f09325be78d677cf7984130ecf06f440b5448c6668baf2588be7fe09c"
+  },
+  "completionBoundary": "DONE for S1 storage foundation only; no complete A01/A02/I01-I05 acceptance or application/provider readiness",
+  "administrativeClosure": "Only excluded review record updated after final CLEAN; reviewed payload and immutable evidence unchanged"
+}

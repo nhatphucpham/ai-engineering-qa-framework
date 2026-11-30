@@ -1,3 +1,9 @@
+# Hiện hành — RA1-S1 thực thi storage trước authority operations, 30/11/2026
+
+User yêu cầu dùng9% tuần cuối cùng để làm; tại đầu phiên account báo91% weekly used. Chọn [S1 storage foundation](RA1-S1-RESULTS.md) từ RA1-D CLEAN đã push6ba8f15, thay vì tuyên bố full integration khi chưa có server authority tables/guards. Fresh profile storage_only có metadata/witness/namespace isolation; không in-place nâng namespace S1 thành full RA1.
+
+Review RA1S1-R001 sửa remap bounded errors và strict bootstrap marker; R002 đưa identity/compatibility/import preflight trước DB start, phân biệt case-group admission budget với SQL/cleanup timeouts. R1ERROR giữ nguyên; R2 actual12groupsPASS/DBSTOPPED. Full27I/A vẫnNOT_RUN,7/12 và human pending không đổi. Kết quả/review/handoff mới là entry hiện hành; lịch sử bên dưới nguyên byte, chưa có Git mutation mới.
+
 # Hiện hành — RA1-D trước integration implementation, 26/11/2026
 
 User tiếp tục sau RC1 commit/push6f720dc. Chọn [server authority design RA1-D](P4D-RA1-PROTOCOL.md) theo prerequisite đã ghi, chưa dựng code tích hợp khi chưa có protocol/version/acceptance review. Tách wire/private-gateway authority khỏi public mutation API1.1; fresh guarded-store marker không cho legacy factory bypass, nhưng giữ frozen witness/unit/core algorithms. Hai mutation guards sở hữu final deadlines và cùng transaction; accepted/completed replay không tái chạy core/send/refund/publication.

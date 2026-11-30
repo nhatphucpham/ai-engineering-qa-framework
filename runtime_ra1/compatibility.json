@@ -1,0 +1,13 @@
+{
+  "version": "ra1-storage-foundation-1.0.0",
+  "files": {
+    "runtime_candidate/storage.py": "2cb485c3c4684b6a650ff5f2abd6a10166ade5d4b397c176534a46c8c61d009a",
+    "runtime_candidate/schema.sql": "9566914df3017f34db74698c87c7f54b2f2ad150b697798f27c6ed7e75e46f65",
+    "runtime_candidate/common.py": "0c981d225b274d206ee0678118a922fda2a08fe68c31a4d9ae764e01d0bf7687",
+    "runtime_candidate/blobs.py": "fea8a418b27be4fa2cd10e67aa9fc21ddf2f5036e83217450b60b94fae95d31b",
+    "spikes/s6b/identity.py": "1e5bb6df314be5872d6d5993ba1372dbcd0ad1da50ee2ee4e8a64dd46eae1dd6",
+    "spikes/s6b/schema.sql": "a5bc32ea75dc97dcf6cceb3ab4ab4ec63ea95b4f6056f210d68303647465bf5d",
+    "spikes/s6b/preflight_b.py": "7a308f8ffe7f60bbda6b279c39baab593decefc2ec450f19e719a7e2f4ff4508",
+    "spikes/s2/local.py": "b95082661328201cb49eaaa6d32ce29650e590c6b00193be36d3cbe53a98e802"
+  }
+}

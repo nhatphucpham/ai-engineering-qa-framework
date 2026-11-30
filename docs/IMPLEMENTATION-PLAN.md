@@ -1,3 +1,9 @@
+# Hiện hành — RA1-S1 storage foundation, 30/11/2026
+
+Đã triển khai isolated storage prerequisite theo [kết quả](RA1-S1-RESULTS.md), [review](ra1-s1-results/review.json) và [handoff](NEXT-SESSION-POST-RA1-S1.md). R1 ERROR giữ nguyên; R2 actual12 storage groups PASS, DB cuối STOPPED. Profile storage_only, không application factory/gateway/assessment/read integration; toàn bộ27 full I/A cases NOT RUN. Chỉ DONE cho S1 khi latest CLEAN và exact snapshot checks PASS; full P4-D/P3-B/P4-E/P5/P6 OPEN,7/12≈58,3%, human pending.
+
+User giao dùng9% tuần còn lại: chọn phần code+actual checks+review có thể khép kín; không mở thêm campaign QA/provider/native/install/pilot/publish hoặc Git mutation. Các output/design/fixture cũ giữ byte, namespace thử mới độc lập và partial/uncertain giữ nguyên.
+
 # Hiện hành — RA1-D server reasoning authority design, 26/11/2026
 
 [Protocol](P4D-RA1-PROTOCOL.md), [acceptance](P4D-RA1-ACCEPTANCE.md), [handoff](NEXT-SESSION-POST-RA1-D.md) và [review](ra1-design/review.json) là output thiết kế trước code tích hợp. Có request/read schemas, strict wire specimens và pure imported-corpus feasibility; không actual server/API/DB proof, toàn bộ15 I +12 A cases NOT RUN. Current store/factory phải chặn legacy bypass và guard cả assessment_accept/worker_submit/replay; opt-in read/export giữ provenance imported/authored thay vì execution label của base projection.
