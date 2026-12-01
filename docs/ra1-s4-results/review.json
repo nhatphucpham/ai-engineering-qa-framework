@@ -1,0 +1,106 @@
+{
+  "version": "ra1-s4-review-1.0.0",
+  "status": "DONE",
+  "verdict": "CLEAN",
+  "scope": "S4 one-time fixed offline release and positive full-frame sink proof only; no model/response/application or full RA1 I/A",
+  "baseline": "0131337543521971ef75e52e1c1a9ce04a6dc130",
+  "reviewer": {
+    "agent": "/root/review_ra1",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "high",
+    "independent": true
+  },
+  "currentSnapshot": "snapshot-r1.json",
+  "rounds": [
+    {
+      "round": "draft/R1 source",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "RA1S4-R001",
+        "RA1S4-R002",
+        "RA1S4-R003"
+      ]
+    },
+    {
+      "round": "R2 actual/source",
+      "verdict": "FINDINGS",
+      "closedFindingIds": [
+        "RA1S4-R001",
+        "RA1S4-R002",
+        "RA1S4-R003"
+      ],
+      "newFindingIds": [
+        "RA1S4-R004"
+      ],
+      "evidence": "R2PASS24 predates connection-gate fix"
+    },
+    {
+      "round": "R3 source/campaign",
+      "verdict": "CODE_CLEAN_PACKAGE_PENDING",
+      "closedFindingIds": [
+        "RA1S4-R001",
+        "RA1S4-R002",
+        "RA1S4-R003",
+        "RA1S4-R004"
+      ],
+      "evidence": "Independent26groups/111currentpins/DBSTOPPED; finalpackagepending"
+    },
+    {
+      "round": "Final full package",
+      "verdict": "CLEAN",
+      "snapshot": "snapshot-r1.json",
+      "sha256": "a20132ef0673a39c09c85aa6f134725781fbfcbb804630eb3521ceb5e36ca0a7",
+      "closedFindingIds": [
+        "RA1S4-R001",
+        "RA1S4-R002",
+        "RA1S4-R003",
+        "RA1S4-R004"
+      ],
+      "newOrReopenedFindings": [],
+      "evidence": "Independent verifier exit0 PASS/MATCH;909baseline906same+3bytepreservingedits/111currentpins/13links;R3actual26groupsPASS/DBSTOPPED;99regressionPASS0error/fail/skip"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RA1S4-R001",
+      "severity": "high",
+      "problem": "Sink receives entire expected frame before bounded authorized copies",
+      "fix": "Digest/length-only sink; issuer verifies chunk inside held unit; zero/prefix serialized-state canary negative",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S4-R002",
+      "severity": "high",
+      "problem": "Fresh release misses exact held account/execution/grant/owner/worker pins",
+      "fix": "S4 admission seals held authority scope and every claim/chunk/EOF/receipt rechecks pins and current predicates; six held-state negatives",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S4-R003",
+      "severity": "medium",
+      "problem": "Port happy paths use self-consistent hashes without independent encoder oracle",
+      "fix": "Compare actual received frame with each own frozen encoder, dialect/model/route/enrollment and receipt identity/hash/count",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S4-R004",
+      "severity": "high",
+      "problem": "Parallel requests on one psycopg connection can share nested transaction and expose uncommitted claim",
+      "fix": "Per-store unit gate rejects nesting and serializes shared connection, deterministic blocked-reader/rollback test and two distinct-handle positive",
+      "status": "CLOSED"
+    }
+  ],
+  "fullRA1CasesExecuted": 0,
+  "fullRA1CasesNotRun": 27,
+  "fullP4D": "OPEN",
+  "productMilestones": "7/12",
+  "humanDecision": "pending",
+  "gitAuthorization": "Continue and commit/push each independently CLEAN slice",
+  "automationId": "ti-p-t-c-qa-framework",
+  "finalSnapshot": {
+    "path": "snapshot-r1.json",
+    "sha256": "a20132ef0673a39c09c85aa6f134725781fbfcbb804630eb3521ceb5e36ca0a7"
+  },
+  "completionBoundary": "DONE only for fixed offline S4 release, not full application/model/provider/transport or I/A readiness",
+  "administrativeClosure": "Only recursion-excluded review record updated after CLEAN; reviewed payload and evidence unchanged"
+}

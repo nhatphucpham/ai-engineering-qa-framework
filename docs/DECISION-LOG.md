@@ -1,3 +1,9 @@
+# Hiện hành — Autonomous hourly continuation và S4, 02/12/2026
+
+User giao tiếp tục đến khi hoàn thành các gate được phép và tự chạy khi limit reset. ACTIVE hourly thread heartbeat kiểm quota, không reset credit/mua thêm, giữ synthetic/review/DBSTOPPED/human gates. Lượt này quota có lại và baseline0131337 sạch, tiếp [S4](RA1-S4-RESULTS.md) thay vì cần user nhắc.
+
+R001–004 sửa sink reference leak trước bounded copy, held account/execution/owner/grant/worker checks, independent3port byte oracle và shared-connection unit gate. R1ERROR13 (fixturefacade), R2PASS24 trước gate được giữ nguyên; R3PASS26/111pins/DBSTOPPED,99regressionPASS. Offline fixture admission không là model call/candidate/QA.27fullI/A NOTRUN,7/12 và human pending không đổi; tự commit/push chỉ sau finalCLEAN.
+
 # Hiện hành — Continuous delivery sau CLEAN, S3 admission, 01/12/2026
 
 User yêu cầu “tiếp tục và commit liên tục”, ghi thành quyền commit/push từng slice sau PASS+CLEAN, thay các entry chưa có quyền Git ở lịch sử. Đã review hai vòng và push S2 55a9136; tiếp [S3 admission/intent](RA1-S3-RESULTS.md) trong fresh profile, không mở context sink trước khi có atomic reservation/owner guard.

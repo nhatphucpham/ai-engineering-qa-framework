@@ -1,0 +1,15 @@
+{
+  "version": "ra1-release-foundation-1.0.0",
+  "files": {
+    "runtime_ra1/intent_storage.py": "973dea867e0070a44eb9db503cdf95d6a98836629659a29db7cc2b2b4b81343d",
+    "runtime_ra1/intent_schema.sql": "7c90559605ecd50717bf62b04dc913b4d6a4e58b1e1ab93aaf7b2234c99945d5",
+    "runtime_ra1/intent_compatibility.json": "6464f750112de9a2db2d84da64897c952aa939c3bd5c6aa28f57f225a926ad70",
+    "runtime_ra1/admission.py": "7ab30ea6943f7c2cbda2252b07a152800129bcf3be1120a3d144855286bd2d3d",
+    "runtime_ra1/release_storage.py": "7d2440d4efc88a1977f913bfce9c8b51500dcef6ee58a786e6f7b2564ee86d78",
+    "runtime_ra1/release_schema.sql": "431d81bbb50a253016462e99767a6d275048fba657c9b1e7b221a7629a82ece6",
+    "runtime_ra1/release.py": "fbb65a02580209c88934ea19a7fe9e3792f7f943e842d33bfc8a8c7b4296ffdb",
+    "spikes/p4d_rc1/local_host.py": "fd8924727e59bc25ce12222f2f2a2f7c4131c906b0b9375d71fbf9371d2d9005",
+    "spikes/p4d_rc1/openai_port.py": "76bb0495ce9ea604b53e6e86c1e1138ab87ccee5de800148614aa780dcbe089a",
+    "spikes/p4d_rc1/anthropic_port.py": "deb7d621e616238366725f594a4ca481afe5d314a4cb6d433c6513fc6c41b50e"
+  }
+}

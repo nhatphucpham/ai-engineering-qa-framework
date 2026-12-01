@@ -1,3 +1,9 @@
+# Hiện hành — RA1-S4 bounded fixed-sink release, 02/12/2026
+
+[Results](RA1-S4-RESULTS.md), [review](ra1-s4-results/review.json), [handoff](NEXT-SESSION-POST-RA1-S4.md): fresh release-only profile, one-time claim/private handle, actual authorized4Kcopies/64KiBframe và positive EOF/hash/count sink receipt. R3 actual26 S4-local groups PASS75.183s/111pins/DBSTOPPED; regression99. Chỉ DONE sau latest CLEAN/exact snapshot checks;27fullI/A NOTRUN,7/12≈58,3%, human pending.
+
+Heartbeat tự tiếp tục sau quota reset từ clean baseline0131337. User cho phép commit/push mỗi PASS+CLEAN slice. S1–S3/fixtures/evidence nguyên byte; không migrate namespace, realprovider/model/QA/install/pilot/publish. Tiếp original-channel response/accounting rồi assessor/worker handoff và guarded application/read/export integration.
+
 # Hiện hành — RA1-S3 atomic admission/intent, 01/12/2026
 
 [Results](RA1-S3-RESULTS.md), [review](ra1-s3-results/review.json), [handoff](NEXT-SESSION-POST-RA1-S3.md): authenticated admission/read, independent derivation proof, canonical receipt/offer và atomic reservation+intent+volatile owner/run binding. R3 actual16 S3-local groups PASS83.495s/103pins/DBSTOPPED; regression99PASS. R1/R2PASS15 giữ nguyên, không final sau findings. DONE chỉ sau latest CLEAN/exact checks;27fullI/A vẫnNOTRUN,7/12≈58,3%, human pending.
