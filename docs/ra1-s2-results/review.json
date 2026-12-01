@@ -1,0 +1,93 @@
+{
+  "version": "ra1-s2-review-1.0.0",
+  "status": "DONE",
+  "verdict": "CLEAN",
+  "scope": "S2 management-only reference; no full RA1 I/A case complete",
+  "baseline": "f73fbe4deeae0146b2fc26712dd5e8b284dff6c2",
+  "reviewer": {
+    "agent": "/root/review_ra1",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "high",
+    "independent": true
+  },
+  "currentSnapshot": "snapshot-r1.json",
+  "rounds": [
+    {
+      "round": "draft/source",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "RA1S2-R001",
+        "RA1S2-R002",
+        "RA1S2-R003",
+        "RA1S2-R004"
+      ]
+    },
+    {
+      "round": "R3 actual code/evidence",
+      "verdict": "CODE_CLEAN_PACKAGE_PENDING",
+      "closedFindingIds": [
+        "RA1S2-R001",
+        "RA1S2-R002",
+        "RA1S2-R003",
+        "RA1S2-R004"
+      ],
+      "evidence": "Independent70 current sourcepins/17managementgroupsPASS/DBSTOPPED; finalsnapshotpending"
+    },
+    {
+      "round": "Final full-package R1",
+      "verdict": "CLEAN",
+      "snapshot": "snapshot-r1.json",
+      "sha256": "3ec352cb0cdf38efbf545851f3e44e7e84ba17400e38a168c2b032350ea26482",
+      "closedFindingIds": [
+        "RA1S2-R001",
+        "RA1S2-R002",
+        "RA1S2-R003",
+        "RA1S2-R004"
+      ],
+      "newOrReopenedFindings": [],
+      "evidence": "Independent verifier exit0 PASS/MATCH;870baseline867unchanged+3bytepreservingedits/70currentcampaignpins/13links;R3actual17managementgroupsPASS/DBSTOPPED;99regressionPASSzeroerror/fail/skip"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RA1S2-R001",
+      "severity": "high",
+      "problem": "Gateway omits authoritative identity project enabled",
+      "fix": "Join projects.enabled under same mutex; C12 identity-only disable no effects",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S2-R002",
+      "severity": "high",
+      "problem": "PG18 NOT NULL catalog constraints reject valid bootstrap",
+      "fix": "Explicit PK/FK/CHECK category counts and separate per-table non-null counts; C01/C15",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S2-R003",
+      "severity": "high",
+      "problem": "IO/DB errors escape exact safe private envelope",
+      "fix": "Catch storage/driver errors outside transaction, fixed codes, no diagnostics/credential; C17 rollback/uncertain reopen",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S2-R004",
+      "severity": "medium",
+      "problem": "Known operation schema errors lose operation identity",
+      "fix": "Recognize only fixed supported names after strict JSON before schema validation, unknown/unimplemented stays null; C02/C06",
+      "status": "CLOSED"
+    }
+  ],
+  "fullRA1CasesExecuted": 0,
+  "fullRA1CasesNotRun": 27,
+  "fullP4D": "OPEN",
+  "productMilestones": "7/12",
+  "humanDecision": "pending",
+  "gitActions": "none",
+  "finalSnapshot": {
+    "path": "snapshot-r1.json",
+    "sha256": "3ec352cb0cdf38efbf545851f3e44e7e84ba17400e38a168c2b032350ea26482"
+  },
+  "completionBoundary": "DONE only for S2 management reference; no complete RA1 I/A case, shipped protected transport or provider/application readiness",
+  "administrativeClosure": "Only recursion-excluded review record updated after CLEAN; reviewed payload/evidence unchanged"
+}

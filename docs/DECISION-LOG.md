@@ -1,3 +1,9 @@
+# Hiện hành — RA1-S2 sau reset tuần, 01/12/2026
+
+User báo đã reset tuần, limit API xác nhận0% used; tiếp bước management đã ghi sau S1. S1f73fbe4 đã push và sạch, chọn boundedS2 gateway/policy trước attempt/sink/fullintegration. Reuse byte-pinned S1 bootstrap qua internal DDL hook trong cùng unit, profile mới management_only; không sửa hoặc adopt namespaceS1.
+
+Review R001–004 chốt identity+runtime project fence, PG18 NOTNULL category riêng, safe error envelopes cho storage/DB failure và recognized-op error identity. R1/R2 ERROR giữ nguyên; R3 actual17groups PASS34.180s/70pins/DBSTOPPED. [Kết quả](RA1-S2-RESULTS.md)/[review](ra1-s2-results/review.json) là gateS2, không fullI/A;27NOTRUN,7/12 và human pending giữ nguyên. No newGit permission/action hoặc realprovider/native/QA/install/pilot/publish.
+
 # Hiện hành — RA1-S1 thực thi storage trước authority operations, 30/11/2026
 
 User yêu cầu dùng9% tuần cuối cùng để làm; tại đầu phiên account báo91% weekly used. Chọn [S1 storage foundation](RA1-S1-RESULTS.md) từ RA1-D CLEAN đã push6ba8f15, thay vì tuyên bố full integration khi chưa có server authority tables/guards. Fresh profile storage_only có metadata/witness/namespace isolation; không in-place nâng namespace S1 thành full RA1.

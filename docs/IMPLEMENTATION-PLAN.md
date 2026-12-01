@@ -1,3 +1,9 @@
+# Hiện hành — RA1-S2 gateway/policy control, 01/12/2026
+
+[Results](RA1-S2-RESULTS.md), [review](ra1-s2-results/review.json), [handoff](NEXT-SESSION-POST-RA1-S2.md): triển khai management-only profile mới, gateway enrollment/epoch revoke, further-restricting policy CAS và current g-auth dưới cùng mutex. R1/R2 ERROR giữ nguyên; R3 actual17 managementgroups PASS34.180s/70sourcepins/DBSTOPPED. Chỉ DONE cho S2 khi latest independent CLEAN và exact snapshot checks PASS.
+
+S1/frozen core/evidence không đổi; không migrate foundation namespaces hoặc mở full application/listener. Attempt/intent/reservation/sink/accounting/acceptance/read integration chưa có;27fullI/A NOTRUN. FullP3-B/P4-D/P4-E/P5/P6 OPEN,7/12≈58,3%, human pending. Tiếp sau weekly reset từ baseline thựcf73fbe4 đã push; không Git/provider/native/QA/install/pilot/publish action mới.
+
 # Hiện hành — RA1-S1 storage foundation, 30/11/2026
 
 Đã triển khai isolated storage prerequisite theo [kết quả](RA1-S1-RESULTS.md), [review](ra1-s1-results/review.json) và [handoff](NEXT-SESSION-POST-RA1-S1.md). R1 ERROR giữ nguyên; R2 actual12 storage groups PASS, DB cuối STOPPED. Profile storage_only, không application factory/gateway/assessment/read integration; toàn bộ27 full I/A cases NOT RUN. Chỉ DONE cho S1 khi latest CLEAN và exact snapshot checks PASS; full P4-D/P3-B/P4-E/P5/P6 OPEN,7/12≈58,3%, human pending.

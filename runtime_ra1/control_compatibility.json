@@ -1,0 +1,13 @@
+{
+  "version": "ra1-control-foundation-1.0.0",
+  "files": {
+    "runtime_ra1/storage.py": "1226f8b79182958d9ad4983f75e7dd0244f21f045ff9f12549e93f8d9211c8ca",
+    "runtime_ra1/schema.sql": "ad4749ce5a1b107f9d5999b069b56e97076d249be62e75184b857b4a3d9f5daa",
+    "runtime_ra1/compatibility.json": "57997aa73a4f01c1d8bf435acbde8ef4e50944f72775069aa971bfd35c763c68",
+    "runtime_ra1/control_storage.py": "6898db32eaaa076805f557db92d86ea2f2c4dd6d994d2309a389a9b4472aea08",
+    "runtime_ra1/control_schema.sql": "7418e2a93a8691bec9b6551dd5609c30b055ddb05f1b52f4f5c070541945bb64",
+    "runtime_ra1/management.py": "bf9ddb62859c04f8a127f7a1ae4b19c7137b20fed24a13a8f1e74f87ce22b264",
+    "runtime_ra1/wire.py": "efb55c71d3f763fad7630ec3c1317733c5663e303bfc8f48165daac81a3f4a51",
+    "schemas/ra1-authority-request-v1.schema.json": "b8c1b08617a4b45436e93425d79908789ae730c635d290d1f22d695147c38a03"
+  }
+}
