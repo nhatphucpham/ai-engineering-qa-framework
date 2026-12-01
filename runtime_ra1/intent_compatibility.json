@@ -1,0 +1,20 @@
+{
+  "version": "ra1-intent-foundation-1.0.0",
+  "files": {
+    "runtime_ra1/control_storage.py": "6898db32eaaa076805f557db92d86ea2f2c4dd6d994d2309a389a9b4472aea08",
+    "runtime_ra1/control_schema.sql": "7418e2a93a8691bec9b6551dd5609c30b055ddb05f1b52f4f5c070541945bb64",
+    "runtime_ra1/control_compatibility.json": "3c8453952bbed9eb645f9218df557dcc60913db5d84cec368580316b6453ae87",
+    "runtime_ra1/management.py": "bf9ddb62859c04f8a127f7a1ae4b19c7137b20fed24a13a8f1e74f87ce22b264",
+    "runtime_ra1/wire.py": "efb55c71d3f763fad7630ec3c1317733c5663e303bfc8f48165daac81a3f4a51",
+    "runtime_ra1/intent_storage.py": "973dea867e0070a44eb9db503cdf95d6a98836629659a29db7cc2b2b4b81343d",
+    "runtime_ra1/intent_schema.sql": "7c90559605ecd50717bf62b04dc913b4d6a4e58b1e1ab93aaf7b2234c99945d5",
+    "runtime_ra1/admission.py": "7ab30ea6943f7c2cbda2252b07a152800129bcf3be1120a3d144855286bd2d3d",
+    "schemas/ra1-authored-record-v1.schema.json": "e4692dd3caa4453316c5be7c69b621ea40b4544912a37c4780a003734cd6f41b",
+    "spikes/vf1/run_vf1.py": "5b7ab3028f86535e293deb486c98d1fbf09923178c785c202d7544292776ec43",
+    "spikes/vf1/core_bridge.py": "0eebc56df58953b6feb3b20fe113a350e42c5fb3aee32678f70d180f779757b3",
+    "spikes/p4d_rc1/contracts.py": "dd0e17d1d22d80f6c3efe37f5116e3c682d9af3ddf26cfbe6d1b8d75f08057ca",
+    "spikes/p4d_rc1/common.py": "212940f3d624f8fcdfd8df6320ccc6add39e5ffe5e88bd985044f89010553441",
+    "spikes/hc1/orchestrator.py": "6d2085cb83cad70bcd249e8d9d0543329c446528f750e89301b8e694435c8ab9",
+    "runtime_candidate/application.py": "d1ce9c9ae2f8fc73b41eae9f2f5886f48d4661f4de710cc8f698e325502be3cc"
+  }
+}

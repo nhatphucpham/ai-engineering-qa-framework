@@ -1,3 +1,9 @@
+# Hiện hành — RA1-S3 atomic admission/intent, 01/12/2026
+
+[Results](RA1-S3-RESULTS.md), [review](ra1-s3-results/review.json), [handoff](NEXT-SESSION-POST-RA1-S3.md): authenticated admission/read, independent derivation proof, canonical receipt/offer và atomic reservation+intent+volatile owner/run binding. R3 actual16 S3-local groups PASS83.495s/103pins/DBSTOPPED; regression99PASS. R1/R2PASS15 giữ nguyên, không final sau findings. DONE chỉ sau latest CLEAN/exact checks;27fullI/A vẫnNOTRUN,7/12≈58,3%, human pending.
+
+User đã ủy quyền tiếp tục và commit/push liên tục sau từng CLEAN slice. S2 đã push55a9136 là baseline S3; commit/push S3 chỉ sau reviewgate. Tiếp one-time release/bounded sink receipt, chưa response/accounting/assessment/read integration hoặc shipped application. Source/fixture/history cũ giữ byte; no realprovider/native/QA/install/pilot/publish.
+
 # Hiện hành — RA1-S2 gateway/policy control, 01/12/2026
 
 [Results](RA1-S2-RESULTS.md), [review](ra1-s2-results/review.json), [handoff](NEXT-SESSION-POST-RA1-S2.md): triển khai management-only profile mới, gateway enrollment/epoch revoke, further-restricting policy CAS và current g-auth dưới cùng mutex. R1/R2 ERROR giữ nguyên; R3 actual17 managementgroups PASS34.180s/70sourcepins/DBSTOPPED. Chỉ DONE cho S2 khi latest independent CLEAN và exact snapshot checks PASS.

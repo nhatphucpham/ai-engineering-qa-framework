@@ -548,3 +548,24 @@
 /spikes/p4d_ra1_s2/cases.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /spikes/p4d_ra1_s2/reopen.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /spikes/p4d_ra1_s2/run.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve exact RA1-S3 admission source and evidence.
+/docs/NEXT-SESSION-POST-RA1-S3.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/RA1-S3-RESULTS.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-s3-results/baseline.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-s3-results/regression-r1.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-s3-results/review.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-s3-results/s3-20261201-r1.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-s3-results/s3-20261201-r2.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-s3-results/s3-20261201-r3.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-s3-results/snapshot-r1.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-s3-results/verify.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/runtime_ra1/ADMISSION-S3.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/runtime_ra1/admission.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/runtime_ra1/intent_compatibility.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/runtime_ra1/intent_schema.sql -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/runtime_ra1/intent_storage.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/spikes/p4d_ra1_s3/__init__.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/spikes/p4d_ra1_s3/cases.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/spikes/p4d_ra1_s3/reopen.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/spikes/p4d_ra1_s3/run.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

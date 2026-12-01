@@ -1,0 +1,23 @@
+CREATE TABLE ra1_fixture_catalog(project text NOT NULL REFERENCES rt_projects(project),id text NOT NULL,
+    payload jsonb NOT NULL,digest text NOT NULL,PRIMARY KEY(project,id));
+CREATE TABLE ra1_derivation_registry(project text NOT NULL,fixture_id text NOT NULL,
+    payload jsonb NOT NULL,digest text NOT NULL,PRIMARY KEY(project,fixture_id),
+    FOREIGN KEY(project,fixture_id) REFERENCES ra1_fixture_catalog(project,id));
+CREATE TABLE ra1_budget_accounts(project text NOT NULL,run_id text NOT NULL,policy_version integer NOT NULL,
+    input_capacity bigint NOT NULL CHECK(input_capacity>=0),output_capacity bigint NOT NULL CHECK(output_capacity>=0),
+    input_reserved bigint NOT NULL DEFAULT 0 CHECK(input_reserved>=0),output_reserved bigint NOT NULL DEFAULT 0 CHECK(output_reserved>=0),
+    input_consumed bigint NOT NULL DEFAULT 0 CHECK(input_consumed>=0),output_consumed bigint NOT NULL DEFAULT 0 CHECK(output_consumed>=0),
+    incident boolean NOT NULL DEFAULT false,PRIMARY KEY(project,run_id,policy_version),
+    FOREIGN KEY(project,run_id) REFERENCES rt_runs(project,id),
+    FOREIGN KEY(project,policy_version) REFERENCES ra1_policies(project,version),
+    CHECK(input_reserved+input_consumed<=input_capacity AND output_reserved+output_consumed<=output_capacity));
+CREATE TABLE ra1_attempts(project text NOT NULL,run_id text NOT NULL,id text NOT NULL,
+    assignment text NOT NULL,policy_version integer NOT NULL,gateway text NOT NULL REFERENCES ra1_gateways(id),
+    gateway_epoch bigint NOT NULL,owner text NOT NULL,offer_ref jsonb NOT NULL,offer_digest text NOT NULL,
+    binding jsonb NOT NULL,deadline timestamptz NOT NULL,version integer NOT NULL CHECK(version=1),
+    state text NOT NULL CHECK(state='admitted'),intent_open boolean NOT NULL CHECK(intent_open),
+    PRIMARY KEY(project,run_id,id),UNIQUE(project,run_id,assignment),UNIQUE(project,run_id),
+    FOREIGN KEY(project,run_id,policy_version) REFERENCES ra1_budget_accounts(project,run_id,policy_version));
+CREATE TABLE ra1_private_receipts(audience text NOT NULL,actor text NOT NULL,epoch bigint NOT NULL,
+    project text NOT NULL,key text NOT NULL,operation text NOT NULL,body_digest text NOT NULL,result jsonb NOT NULL,
+    PRIMARY KEY(audience,actor,epoch,project,key));

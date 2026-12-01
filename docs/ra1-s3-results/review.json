@@ -1,0 +1,114 @@
+{
+  "version": "ra1-s3-review-1.0.0",
+  "status": "DONE",
+  "verdict": "CLEAN",
+  "scope": "S3 admission-only; seeded assignment and credential-authenticated collector helper; no full RA1 I/A completion",
+  "baseline": "55a913626e72f7fa1ca47452c901e440749b6f1a",
+  "reviewer": {
+    "agent": "/root/review_ra1",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "high",
+    "independent": true
+  },
+  "currentSnapshot": "snapshot-r1.json",
+  "rounds": [
+    {
+      "round": "draft source",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "RA1S3-R001",
+        "RA1S3-R002",
+        "RA1S3-R003",
+        "RA1S3-R004"
+      ]
+    },
+    {
+      "round": "R1/R2 exactness regression",
+      "verdict": "FINDINGS",
+      "reopenedFindingIds": [
+        "RA1S3-R001",
+        "RA1S3-R002"
+      ],
+      "newFindingIds": [
+        "RA1S3-R005"
+      ],
+      "evidence": "R1/R2 each15actualgroupsPASS but canonical typing/proof and cross-assignment replacement defects remained"
+    },
+    {
+      "round": "R3 source/campaign",
+      "verdict": "CODE_CLEAN_PACKAGE_PENDING",
+      "closedFindingIds": [
+        "RA1S3-R001",
+        "RA1S3-R002",
+        "RA1S3-R003",
+        "RA1S3-R004",
+        "RA1S3-R005"
+      ],
+      "evidence": "Independent16groups/103currentpins/DBSTOPPED; finalsnapshotpending"
+    },
+    {
+      "round": "Final full package",
+      "verdict": "CLEAN",
+      "snapshot": "snapshot-r1.json",
+      "sha256": "afeb28d5cd47b2b082c917e501d562b1a181fa2b4765d7a08176a8cda693823a",
+      "closedFindingIds": [
+        "RA1S3-R001",
+        "RA1S3-R002",
+        "RA1S3-R003",
+        "RA1S3-R004",
+        "RA1S3-R005"
+      ],
+      "newOrReopenedFindings": [],
+      "evidence": "Independent verifier exit0 PASS/MATCH;890baseline887byteidentical+3bytepreservingedits/103currentpins/13links;R3actual16admissiongroupsPASS/DBSTOPPED;99regressionPASSzeroerror/fail/skip"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RA1S3-R001",
+      "severity": "high",
+      "problem": "Historical replay lacks current delegation/services and authoritative exact receipt comparison",
+      "fix": "Recompute canonical receipt/body/offer, current owner/grant/worker/assessor read authority; bool corruption negative",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S3-R002",
+      "severity": "high",
+      "problem": "Synthetic lineage/weak scope digest instead of independently registered exact derivative",
+      "fix": "Separate derivation registry full job field/source/target/contract proof; canonical payload and actual hash verification, complete authority scope",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S3-R003",
+      "severity": "medium",
+      "problem": "Read expiry predicates local/unpropagated and before expensive IO",
+      "fix": "Thread true outer deadlines, witness before last DB clock, sentinel unwinds all read/replay returns; g/user final expiry tests",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S3-R004",
+      "severity": "medium",
+      "problem": "Catalog rebuild/domain/malformed data errors escape safe envelope",
+      "fix": "Bound domain errors at private boundary; bad registered closed raw source hash returns fixed integrity code, zero effects",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S3-R005",
+      "severity": "high",
+      "problem": "New assignment/policy/account can replace first attempt of same run",
+      "fix": "Strong UNIQUE(project,run), any-run prior binding lookup, funded changed-assignment/new-policy two-account negative",
+      "status": "CLOSED"
+    }
+  ],
+  "fullRA1CasesExecuted": 0,
+  "fullRA1CasesNotRun": 27,
+  "fullP4D": "OPEN",
+  "productMilestones": "7/12",
+  "humanDecision": "pending",
+  "gitAuthorization": "Continue and commit/push each completed independently CLEAN slice",
+  "finalSnapshot": {
+    "path": "snapshot-r1.json",
+    "sha256": "afeb28d5cd47b2b082c917e501d562b1a181fa2b4765d7a08176a8cda693823a"
+  },
+  "completionBoundary": "DONE only for S3 admission-only reference, no context release/full RA1 I/A/shipped transport or end-to-end pipeline",
+  "administrativeClosure": "Only recursion-excluded review record updated after CLEAN; reviewed payload and evidence unchanged"
+}

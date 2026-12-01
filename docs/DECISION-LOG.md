@@ -1,3 +1,9 @@
+# Hiện hành — Continuous delivery sau CLEAN, S3 admission, 01/12/2026
+
+User yêu cầu “tiếp tục và commit liên tục”, ghi thành quyền commit/push từng slice sau PASS+CLEAN, thay các entry chưa có quyền Git ở lịch sử. Đã review hai vòng và push S2 55a9136; tiếp [S3 admission/intent](RA1-S3-RESULTS.md) trong fresh profile, không mở context sink trước khi có atomic reservation/owner guard.
+
+Review R001–005 buộc canonical receipt/proof thay Python bool/number equality, independently registered field/source lineage, final witness→DB clock read check, safe catalog errors và UNIQUE(project,run) xuyên assignment/policy. R3 actual16groupsPASS/103pins/DBSTOPPED,99regressionPASS; giữ R1/R2PASS15 lịch sử. Assignment vẫn seeded và collector helper không là ordinary API pipeline;27fullI/A NOTRUN,7/12 và human pending không đổi.
+
 # Hiện hành — RA1-S2 sau reset tuần, 01/12/2026
 
 User báo đã reset tuần, limit API xác nhận0% used; tiếp bước management đã ghi sau S1. S1f73fbe4 đã push và sạch, chọn boundedS2 gateway/policy trước attempt/sink/fullintegration. Reuse byte-pinned S1 bootstrap qua internal DDL hook trong cùng unit, profile mới management_only; không sửa hoặc adopt namespaceS1.
