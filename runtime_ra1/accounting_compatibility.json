@@ -1,0 +1,12 @@
+{
+  "files": {
+    "runtime_ra1/accounting.py": "d44566330f3e9ee7c58cd5f1b44e5f3fa7767e391524d691a3d837c01be21757",
+    "runtime_ra1/accounting_schema.sql": "e01b6dc4ad9ff8e541259e8b373cef9f71badfacc8848bc7820bfbdcda8172cf",
+    "runtime_ra1/accounting_storage.py": "a4314416feb60d032ba1d28e5a9abb6ec30c24abdb41c1a2085105332caed105",
+    "runtime_ra1/release.py": "fbb65a02580209c88934ea19a7fe9e3792f7f943e842d33bfc8a8c7b4296ffdb",
+    "runtime_ra1/release_compatibility.json": "a55fe43f9cf6b7eb951d043402b884ace337793fc96754788405aacb479e252c",
+    "runtime_ra1/release_schema.sql": "431d81bbb50a253016462e99767a6d275048fba657c9b1e7b221a7629a82ece6",
+    "runtime_ra1/release_storage.py": "7d2440d4efc88a1977f913bfce9c8b51500dcef6ee58a786e6f7b2564ee86d78"
+  },
+  "version": "ra1-accounting-foundation-1.0.0"
+}

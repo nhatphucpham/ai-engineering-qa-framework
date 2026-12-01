@@ -1,3 +1,9 @@
+# Hiện hành — S5 accounting prerequisite riêng, 02/12/2026
+
+User giao tiếp tục đến khi hoàn thành và tự chạy khi limit reset; giữ quyền commit/push từng PASS+CLEAN slice. Tiếp S4 d65e556 bằng [S5-A](RA1-S5A-RESULTS.md) accounting_only thay vì gộp response/candidate khi pending/incident reducer chưa kiểm được. Lý do: observation pending phải fence trước khi sử dụng và incident phải durable trước safe error; S5-B sẽ gắn response/mappers vào cùng authority đã kiểm.
+
+Review R001–005 yêu cầu original sealed bounds và ledger/account/intent nhất quán, exact policy-account read, same-unit issuance anchor, safe post-delivery loss, explicit Admin, actual journal witness oracle và chỉ newly contradictory source mới bypass CAS. Unknown/equal stale sau incident vẫn pending. Giữ R1 ERROR2, R2 PASS22 trước fix, final R3 campaign23 và99regression theo evidence/review hiện hành; không sửa lịch sử. Full27I/A NOTRUN,7/12 và human pending không đổi; không mapper/normalization/model thật/candidate/QA/approval trong slice.
+
 # Hiện hành — Autonomous hourly continuation và S4, 02/12/2026
 
 User giao tiếp tục đến khi hoàn thành các gate được phép và tự chạy khi limit reset. ACTIVE hourly thread heartbeat kiểm quota, không reset credit/mua thêm, giữ synthetic/review/DBSTOPPED/human gates. Lượt này quota có lại và baseline0131337 sạch, tiếp [S4](RA1-S4-RESULTS.md) thay vì cần user nhắc.

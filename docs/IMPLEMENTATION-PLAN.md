@@ -1,3 +1,9 @@
+# Hiện hành — RA1-S5-A accounting trước response, 02/12/2026
+
+Baseline S4 thực d65e556 đã push và sạch đầu slice. Tách S5-A accounting_only vì cần kiểm pending/reservation/incident trước candidate normalization; [kết quả](RA1-S5A-RESULTS.md), [review](ra1-s5a-results/review.json), [handoff](NEXT-SESSION-POST-RA1-S5A.md) ghi exact snapshot. Chỉ DONE đúng scope sau final CLEAN, không full S5. Fresh schema có original-channel Admin-enrolled usage observations, issuance anchor trong sink receipt transaction, accounting RPC/CAS/idempotency, unknown giữ reservation, valid settle và sticky incident. Không mapper/response/candidate/report.
+
+R1 ERROR2 giữ nguyên; R2 PASS22 trước stale-incident fix; final R3 campaign23 và regression99 phải được review đúng source pins, DB cuối STOPPED. R001–005 giữ stable IDs. Tiếp S5-B authored response/3port normalization/record rồi assessor-worker guards/imported reads và full I/A. 27fullI/A NOTRUN,7/12≈58,3%, full P3-B/P4-D/P4-E/P5/P6 OPEN, human pending. User tiếp tục ủy quyền tự commit/push mỗi PASS+CLEAN slice và hourly resume khi quota reset; không credit/realprovider/install/pilot/publish/tự duyệt gate thiếu.
+
 # Hiện hành — RA1-S4 bounded fixed-sink release, 02/12/2026
 
 [Results](RA1-S4-RESULTS.md), [review](ra1-s4-results/review.json), [handoff](NEXT-SESSION-POST-RA1-S4.md): fresh release-only profile, one-time claim/private handle, actual authorized4Kcopies/64KiBframe và positive EOF/hash/count sink receipt. R3 actual26 S4-local groups PASS75.183s/111pins/DBSTOPPED; regression99. Chỉ DONE sau latest CLEAN/exact snapshot checks;27fullI/A NOTRUN,7/12≈58,3%, human pending.

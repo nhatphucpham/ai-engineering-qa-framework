@@ -1,0 +1,129 @@
+{
+  "version": "ra1-s5a-review-1.0.0",
+  "status": "DONE",
+  "verdict": "CLEAN",
+  "scope": "S5-A accounting_only; no response/normalization/candidate or full RA1 I/A",
+  "baseline": "d65e556f9402c461040722e17d1c6f0f43477bf5",
+  "reviewer": {
+    "agent": "/root/review_ra1",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "high",
+    "independent": true
+  },
+  "currentSnapshot": "snapshot-r1.json",
+  "rounds": [
+    {
+      "round": "Draft source",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "RA1S5A-R001",
+        "RA1S5A-R002",
+        "RA1S5A-R003"
+      ]
+    },
+    {
+      "round": "Revised source and campaign oracle",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "RA1S5A-R001",
+        "RA1S5A-R002",
+        "RA1S5A-R004"
+      ]
+    },
+    {
+      "round": "R2 PASS source re-review",
+      "verdict": "FINDINGS",
+      "closedFindingIds": [
+        "RA1S5A-R001",
+        "RA1S5A-R002",
+        "RA1S5A-R003",
+        "RA1S5A-R004"
+      ],
+      "newFindingIds": [
+        "RA1S5A-R005"
+      ]
+    },
+    {
+      "round": "R3 source and document precision",
+      "verdict": "FINDINGS",
+      "closedFindingIds": [
+        "RA1S5A-R005"
+      ],
+      "newFindingIds": [
+        "RA1S5A-R006"
+      ]
+    },
+    {
+      "round": "Final full package",
+      "verdict": "CLEAN",
+      "snapshot": "snapshot-r1.json",
+      "sha256": "59618ac2ac15c01638265480bce843e39883f0f0c0a5c3886dd9f2ecd908b539",
+      "closedFindingIds": [
+        "RA1S5A-R001",
+        "RA1S5A-R002",
+        "RA1S5A-R003",
+        "RA1S5A-R004",
+        "RA1S5A-R005",
+        "RA1S5A-R006"
+      ],
+      "newOrReopenedFindings": [],
+      "evidence": "Independent verifier PASS/MATCH;928baseline925same+3bytepreservingedits/118currentpins/12links;R3actual23groupsPASS103.497s/DBSTOPPED;99regressionPASS0error/fail/skip"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RA1S5A-R001",
+      "severity": "high",
+      "problem": "Unsealed reservation and incoherent ledger/balance/intent; wrong policy account read",
+      "fix": "Original offer bounds and typed binding; coherent held/settled vector and intent for mutation/replay/read; policy-pinned account; A19",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S5A-R002",
+      "severity": "high",
+      "problem": "Usage lacked exact issuance provenance; later SQL seal could bless substituted invocation or leak post-effect exception",
+      "fix": "Original-transaction AFTER INSERT receipt anchor, volatile returned receipt seal, raw frame/source verification including reopen; bounded post-delivery error with no seal/retry; A17/A20/A21",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S5A-R003",
+      "severity": "medium",
+      "problem": "Missing administrator principal could reach private enrollment unchecked",
+      "fix": "Explicit non-null principal then real admin check, no effects for nil/owner/viewer/g credentials; A03",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S5A-R004",
+      "severity": "medium",
+      "problem": "Campaign treated hexadecimal witness nonce as integer and used wrong gateway-auth expectations",
+      "fix": "Journal previous/next actual nonce oracle, operation counts/versions and fixed error per credential; A03/A06/A09/A11/A16",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S5A-R005",
+      "severity": "high",
+      "problem": "Existing incident allowed stale ordinary equal/unknown observation to bypass CAS",
+      "fix": "Only newly contradictory source bypasses CAS; equal/unknown stale remain pending then current CAS records sticky incident; A23",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S5A-R006",
+      "severity": "medium",
+      "problem": "Draft conflated SQL atomicity with external witness and same-process service reopen with process restart",
+      "fix": "Contract/results/handoff distinguish filesystem-before-SQL ordering, injected rollback from unknown commit ack, and actual fresh connection/service measurement",
+      "status": "CLOSED"
+    }
+  ],
+  "fullRA1CasesExecuted": 0,
+  "fullRA1CasesNotRun": 27,
+  "fullS5": "OPEN",
+  "fullP4D": "OPEN",
+  "productMilestones": "7/12",
+  "humanDecision": "pending",
+  "gitAuthorization": "Continue and commit/push each independently CLEAN slice",
+  "automationId": "ti-p-t-c-qa-framework",
+  "finalSnapshot": {
+    "path": "docs/ra1-s5a-results/snapshot-r1.json",
+    "sha256": "59618ac2ac15c01638265480bce843e39883f0f0c0a5c3886dd9f2ecd908b539"
+  }
+}
