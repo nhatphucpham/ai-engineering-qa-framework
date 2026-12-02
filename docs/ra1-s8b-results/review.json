@@ -1,0 +1,135 @@
+{
+  "version": "ra1-s8b-review-1.0.0",
+  "status": "DONE",
+  "verdict": "CLEAN",
+  "scope": "S8-B publication_only; no content/read profile/full I-A",
+  "baseline": "12af0e497ecf6cc5d4108ddbbfb8cb9714fcdcca",
+  "reviewer": {
+    "agent": "/root/review_ra1",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "high",
+    "independent": true
+  },
+  "currentSnapshot": "snapshot-r2.json",
+  "rounds": [
+    {
+      "round": "Draft source",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "RA1S8B-R001",
+        "RA1S8B-R002",
+        "RA1S8B-R003",
+        "RA1S8B-R004"
+      ]
+    },
+    {
+      "round": "Residual ordering/schema review",
+      "verdict": "FINDINGS",
+      "closedFindingIds": [
+        "RA1S8B-R001",
+        "RA1S8B-R004"
+      ],
+      "openFindingIds": [
+        "RA1S8B-R002",
+        "RA1S8B-R003"
+      ],
+      "evidence": "Retain R1 SyntaxError and R2/R3 FK mismatch errors; no passing campaign yet"
+    },
+    {
+      "round": "Revised source",
+      "verdict": "SOURCE_CLEAN_PACKAGE_PENDING",
+      "closedFindingIds": [
+        "RA1S8B-R001",
+        "RA1S8B-R002",
+        "RA1S8B-R003",
+        "RA1S8B-R004"
+      ],
+      "evidence": "Reviewer verified current seven pins; actual campaign/package still pending"
+    },
+    {
+      "round": "Actual R4 validation",
+      "verdict": "PASS_PACKAGE_REVIEW_PENDING",
+      "evidence": "R4 PASS25/223.224s/161pins/33assessments/62submits/DBSTOPPED;regression99PASS0/0/0/37.099s"
+    },
+    {
+      "round": "Final package r1",
+      "verdict": "FINDINGS",
+      "snapshot": "snapshot-r1.json",
+      "sha256": "74fd2d5a20880579618d73e577fac7ef02a22bbb0d285362f3c5fc6ad415d5f7",
+      "closedFindingIds": [
+        "RA1S8B-R001",
+        "RA1S8B-R002",
+        "RA1S8B-R003",
+        "RA1S8B-R004"
+      ],
+      "newFindingIds": [
+        "RA1S8B-R005"
+      ],
+      "evidence": "Independent PASS/MATCH25/161/33/62/99/DBSTOPPED; docs wording only"
+    },
+    {
+      "round": "Final exact package r2",
+      "verdict": "CLEAN",
+      "snapshot": "snapshot-r2.json",
+      "sha256": "11775d25aa42ed4b3e5c4f8d7299b97d7bc7a5a7c401cb8c58104fd67b36c5fc",
+      "closedFindingIds": [
+        "RA1S8B-R001",
+        "RA1S8B-R002",
+        "RA1S8B-R003",
+        "RA1S8B-R004",
+        "RA1S8B-R005"
+      ],
+      "newOrReopenedFindings": [],
+      "evidence": "Independent PASS/MATCH1022/1019+3/13links;R4PASS25/223.224s/161pins/33assessments/62submits;99regression0/0/0;DBSTOPPED"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RA1S8B-R001",
+      "severity": "high",
+      "status": "CLOSED",
+      "problem": "Copied worker digest method lacked regex import",
+      "fix": "Explicit re import"
+    },
+    {
+      "id": "RA1S8B-R002",
+      "severity": "high",
+      "status": "CLOSED",
+      "problem": "Current private authority and new-work deadline/phase/expensive proof order leaked state and did IO before work admission",
+      "fix": "Actualworker/originallease/currentread auth first, cheap coherence, live work/immutableclock before collector/catalog/retained; P05/P07/P23"
+    },
+    {
+      "id": "RA1S8B-R003",
+      "severity": "high",
+      "status": "CLOSED",
+      "problem": "New SQL issuance prerequisites unchecked; corrected FK target plus conditional triggers needed closure",
+      "fix": "Four exact PK/FK/notnull relation checks; three enabled unconditional zeroarg INSERT triggers and exact function source; P21"
+    },
+    {
+      "id": "RA1S8B-R004",
+      "severity": "high",
+      "status": "CLOSED",
+      "problem": "Late captured valid swapped report refs/projection could be blessed as original publisher result",
+      "fix": "Independent original rt_reports INSERT anchor full row; compare at final linkage; P22"
+    },
+    {
+      "id": "RA1S8B-R005",
+      "severity": "medium",
+      "status": "CLOSED",
+      "problem": "Deadline ordering prose implied no early blob/witness reads and no blob IO on replay",
+      "fix": "Specify before expensive proof/core/report staging/witness advancement; replay reads existing blobs/witness but no writes or advancement"
+    }
+  ],
+  "fullRA1CasesExecuted": 0,
+  "fullRA1CasesNotRun": 27,
+  "fullS5": "OPEN",
+  "fullP4D": "OPEN",
+  "productMilestones": "7/12",
+  "humanDecision": "pending",
+  "gitAuthorization": "Continue and commit/push each independently CLEAN slice",
+  "automationId": "ti-p-t-c-qa-framework",
+  "finalSnapshot": {
+    "path": "docs/ra1-s8b-results/snapshot-r2.json",
+    "sha256": "11775d25aa42ed4b3e5c4f8d7299b97d7bc7a5a7c401cb8c58104fd67b36c5fc"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "version": "ra1-publication-foundation-1.0.0",
+  "files": {
+    "runtime_ra1/worker_receipt_storage.py": "2c4c603e5e2b7c0b3b9a2d5af278c8cda48d9a4135510e3ecd571919f9b74548",
+    "runtime_ra1/worker_receipt_schema.sql": "ec0f414fc553fe2f87fc706014073bcae7c7ced73df3cb00ba928b13c07173a4",
+    "runtime_ra1/worker_receipt_compatibility.json": "e242892d4808aa7e23b9dd358c6b70e2ee95fb075c005a61d0adf08d32b36c7c",
+    "runtime_ra1/worker_receipt.py": "e0aa47d576da237eaccb90f733a8f3d97de43c24bc1bb72d8093b2a0c7961299",
+    "runtime_ra1/publication_storage.py": "f5eb2fb945f0d28ca4d4cdc47302e0c5924d3620e348bb1b37faaeee02284026",
+    "runtime_ra1/publication_schema.sql": "13a6af34ba2b66904e2515df5d4588f28c02bd0a3d277ea9755ac8364ce8a9b6",
+    "runtime_ra1/publication.py": "f78567763ce94722dd02ad7630d1bca2b95bdcb6564d251f15e9fa3d11084915"
+  }
+}
