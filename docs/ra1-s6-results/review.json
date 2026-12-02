@@ -1,0 +1,168 @@
+{
+  "version": "ra1-s6-review-1.0.0",
+  "status": "DONE",
+  "verdict": "CLEAN",
+  "scope": "S6 protected local intended-assessor acquisition only; no assessment_accept/worker receipt/submit/publication/app profile/full I/A",
+  "baseline": "a33c09f19321ce156d95d50786e4d1ebe4e8947a",
+  "reviewer": {
+    "agent": "/root/review_ra1",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "high",
+    "independent": true
+  },
+  "currentSnapshot": "snapshot-r3.json",
+  "rounds": [
+    {
+      "round": "Draft source",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "RA1S6-R001",
+        "RA1S6-R002",
+        "RA1S6-R003",
+        "RA1S6-R004"
+      ],
+      "evidence": "Source review before first DB campaign"
+    },
+    {
+      "round": "R1 exact package",
+      "verdict": "FINDINGS",
+      "snapshot": "snapshot-r1.json",
+      "sha256": "271e19c25a554a40d381e7bfcc5bee443aa792197c3dbf2cf281d8b7cc50bb41",
+      "closedFindingIds": [
+        "RA1S6-R001",
+        "RA1S6-R002",
+        "RA1S6-R003",
+        "RA1S6-R004"
+      ],
+      "newFindingIds": [
+        "RA1S6-R005"
+      ],
+      "evidence": "Independent R1 verifier PASS/MATCH;20groups/99regression/132pins/DBSTOPPED;immutable deadline absent"
+    },
+    {
+      "round": "R2 source and root diagnostic audit",
+      "verdict": "FINDINGS",
+      "closedFindingIds": [
+        "RA1S6-R005"
+      ],
+      "newFindingIds": [
+        "RA1S6-R006"
+      ],
+      "evidence": "R2PASS21/94.111s after deadline fix; effective availability fix now R3"
+    },
+    {
+      "round": "R3 package independent reviews",
+      "snapshot": "snapshot-r2.json",
+      "sha256": "61707b8d20e913a4af0c72d34de119ca9e28c86e42b83b5fe491889eb63152bc",
+      "primaryVerdict": "CLEAN",
+      "additionalVerdict": "FINDINGS",
+      "reopenedFindingIds": [
+        "RA1S6-R002"
+      ],
+      "evidence": "Independent verifier PASS/MATCH; additional review found metadata authorization via mutable SQL gateway despite byte guard"
+    },
+    {
+      "round": "Additional final review interrupted",
+      "verdict": "INCOMPLETE_LIMIT",
+      "snapshot": "snapshot-r3.json",
+      "evidence": "Source fix approved; final package turn stopped on quota before verdict, resumed after reset without file changes"
+    },
+    {
+      "round": "Final full package",
+      "reviewer": "/root/review_ra1",
+      "verdict": "CLEAN",
+      "snapshot": "snapshot-r3.json",
+      "sha256": "87f151120daf31e1c0dd90c53790343d0a57d7d66b49eb64dcf66b97a302935b",
+      "closedFindingIds": [
+        "RA1S6-R001",
+        "RA1S6-R002",
+        "RA1S6-R003",
+        "RA1S6-R004",
+        "RA1S6-R005",
+        "RA1S6-R006"
+      ],
+      "newOrReopenedFindings": [],
+      "evidence": "Independent verifier PASS/MATCH963baseline960same+3bytepreservingedits/132currentR4pins/13links;21groupsPASS93.668s/DBSTOPPED;99regressionPASS0/0/0;R002 alternate metadata exactdeny and viewer history"
+    },
+    {
+      "round": "Final full package",
+      "reviewer": "/root/review_s6_final",
+      "verdict": "CLEAN",
+      "snapshot": "snapshot-r3.json",
+      "sha256": "87f151120daf31e1c0dd90c53790343d0a57d7d66b49eb64dcf66b97a302935b",
+      "closedFindingIds": [
+        "RA1S6-R001",
+        "RA1S6-R002",
+        "RA1S6-R003",
+        "RA1S6-R004",
+        "RA1S6-R005",
+        "RA1S6-R006"
+      ],
+      "newOrReopenedFindings": [],
+      "evidence": "Independent verifier PASS/MATCH963baseline960same+3bytepreservingedits/132currentR4pins/13links;21groupsPASS93.668s/DBSTOPPED;99regressionPASS0/0/0;R002 alternate metadata exactdeny and viewer history"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RA1S6-R001",
+      "severity": "high",
+      "problem": "Recipient could not obtain copied plaintext without server-internal access and server retained buffers",
+      "fix": "Credential-bound recipient-owned received/finished API; weak metadata-only registry and terminal eviction; H02/H05/H17",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S6-R002",
+      "severity": "high",
+      "problem": "Mutable SQL gateway routing could replace revoked original gateway",
+      "fix": "Canonical SQL routing against sealed project/run/assignment/gateway/epoch/policy and offer target before each copy; H12 legitimate alternate negative; authenticate all gateway diagnostic/receipt reads against sealed original gateway/epoch before any metadata, H12 exact alternate denial with authorized viewer history",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S6-R003",
+      "severity": "high",
+      "problem": "Wrong caller could burn receiver or learn historical delivery count",
+      "fix": "Authenticate actual intended token/epoch/request before spending; unrelated calls zero this-invocation bytes, cannot read recipient data; H05",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S6-R004",
+      "severity": "high",
+      "problem": "Authenticated EOF was marked after final identity mutex released",
+      "fix": "Finish actual recipient inside final authority unit after last witness/time check; H02 owner assertion and H14 both committed orderings",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S6-R005",
+      "severity": "high",
+      "problem": "Mutable SQL deadline could extend immutable offer deadline for protected acquisition",
+      "fix": "Append original UTC offer expiry and reject SQL extension in shared factory/copy/EOF path; shorter SQL deadline remains checked; H19/H09/H13",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S6-R006",
+      "severity": "medium",
+      "problem": "Inherited diagnostic availability could advertise candidate denied by stricter S6 routing/deadline/wire checks",
+      "fix": "Share auth-independent frame eligibility for status-only diagnostic; keep actual assessor auth in protected entrypoints; original expiry fence and history reads; H12/H19",
+      "origin": "root source audit; independently confirmed in revised package review",
+      "status": "CLOSED"
+    }
+  ],
+  "fullRA1CasesExecuted": 0,
+  "fullRA1CasesNotRun": 27,
+  "fullS5": "OPEN",
+  "fullP4D": "OPEN",
+  "productMilestones": "7/12",
+  "humanDecision": "pending",
+  "gitAuthorization": "Continue and commit/push each independently CLEAN slice",
+  "automationId": "ti-p-t-c-qa-framework",
+  "additionalReviewer": {
+    "agent": "/root/review_s6_final",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "high",
+    "independent": true
+  },
+  "finalSnapshot": {
+    "path": "docs/ra1-s6-results/snapshot-r3.json",
+    "sha256": "87f151120daf31e1c0dd90c53790343d0a57d7d66b49eb64dcf66b97a302935b"
+  }
+}

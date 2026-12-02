@@ -1,3 +1,9 @@
+# Hiện hành — S6 handoff trước acceptance guard, 02/12/2026
+
+Heartbeat tiếp tục khi usage API báo0% phiên/tuần, từ S5-B a33c09f đã push/sạch; không reset credit. Chọn [S6](RA1-S6-RESULTS.md) protected acquisition trước normal assessment acceptance vì assessor phải có exact body thực nhận từ original stored candidate, không direct DB/golden packet/bootstrap handoff. Đây là in-process fixed endpoint synthetic; chưa private network/application transport.
+
+Review R001–006 yêu cầu recipient-owned bytes usable qua credential-bound API và weak metadata registry, original sealed routing/gateway cho cả actual bytes và metadata reads chứ không mutable SQL route, auth trước spend, actual EOF cùng current mutex, immutable offer UTC deadline và effective availability. Fresh read reacquisition không mapper/core/budget/witness; registered pending/incident/revoke chặn next copy/EOF. Current21group campaign và99regression là slice evidence, không full I/A;27NOTRUN,7/12 và human/stack/target gates không đổi. Không old-source changes/uncertainty repair/realprovider/install/pilot/publish.
+
 # Hiện hành — Tiếp tự động sau reset, S5-B response/record, 02/12/2026
 
 Quota phiên trở về0%, weekly50%; heartbeat thực tiếp từ clean S5-A 4ebff411 đã push, giữ quyền tự commit/push PASS+CLEAN. Chọn original-channel unique response/3port normalization/private record đúng handoff S5-A; chưa gộp intended-assessor handoff và guarded application acceptance/publication chưa có. [S5-B](RA1-S5B-RESULTS.md) không tự là full I/A.

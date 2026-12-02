@@ -1,0 +1,105 @@
+{
+  "version": "ra1-s6-snapshot-1.0.0",
+  "status": "PASS",
+  "baselineFiles": 963,
+  "unchangedFiles": 960,
+  "bytePreservingEdits": [
+    ".gitattributes",
+    "docs/DECISION-LOG.md",
+    "docs/IMPLEMENTATION-PLAN.md"
+  ],
+  "handoffGroups": 21,
+  "campaignSourcePins": 132,
+  "regressionTests": 99,
+  "runtimeAcceptanceCasesExecuted": 0,
+  "runtimeAcceptanceCasesNotRun": 27,
+  "databaseFinalStatus": "STOPPED",
+  "links": 12,
+  "payload": {
+    ".gitattributes": {
+      "sha256": "e1c8abcf2c85a6312d0907002f7587b50d97b45ac940755887b17e71bd11a34d",
+      "bytes": 70431
+    },
+    "docs/DECISION-LOG.md": {
+      "sha256": "b0680e8a88c71ca20f1fba388f63c38e0c1af3ac6c5609902197a5d75f124801",
+      "bytes": 73638
+    },
+    "docs/IMPLEMENTATION-PLAN.md": {
+      "sha256": "108ea99ed1ec39b142fc3b0269cfc15a5075047c2cb29ef0567f5f4af5ccd2a0",
+      "bytes": 55358
+    },
+    "docs/NEXT-SESSION-POST-RA1-S6.md": {
+      "sha256": "d73912beeedabf627f128e204a15a04191a6c4839bda60c418c8b37df05fc73a",
+      "bytes": 3321
+    },
+    "docs/RA1-S6-RESULTS.md": {
+      "sha256": "a257480c1a874d212bb9f45ab6ce7f68cf34a63496eae0a8d1d860fe88bbc9f1",
+      "bytes": 4433
+    },
+    "docs/ra1-s6-results/baseline.json": {
+      "sha256": "48678d2fe9510fce367f189fd382274182afef7a377f551cefff64bf5f384e6e",
+      "bytes": 153957
+    },
+    "docs/ra1-s6-results/regression-r1.json": {
+      "sha256": "bde3fe562eaa601d92caf1062d8600c9039f56b61f19a90d971aa5a3e2ee07da",
+      "bytes": 27931
+    },
+    "docs/ra1-s6-results/s6-20261202-r1.json": {
+      "sha256": "1a8d6ace0d8ce4e17149f13e7b289d97f8b3de73b7f1a99ddb47119d0eca404c",
+      "bytes": 31087
+    },
+    "docs/ra1-s6-results/s6-20261202-r2.json": {
+      "sha256": "eb36255998cb315f595f929cf3d4706ce82b8fddde3dcaf833d8fc0ced5c01eb",
+      "bytes": 31191
+    },
+    "docs/ra1-s6-results/s6-20261202-r3.json": {
+      "sha256": "53db2310d7f95bee06b0e23d3ac7ea519369e1f4233ac30045c56d4ab7378f3f",
+      "bytes": 31191
+    },
+    "docs/ra1-s6-results/snapshot-r1.json": {
+      "sha256": "271e19c25a554a40d381e7bfcc5bee443aa792197c3dbf2cf281d8b7cc50bb41",
+      "bytes": 3122
+    },
+    "docs/ra1-s6-results/verify.py": {
+      "sha256": "3625df8e86e5da22074d844cf46745ad8ddf08eecdfd0094a39626e8fce193d7",
+      "bytes": 7266
+    },
+    "runtime_ra1/HANDOFF-S6.md": {
+      "sha256": "7327ac6192741fac1fd2a55932d982e8cee7f34d9fe298bf0eea5019de145aa4",
+      "bytes": 5830
+    },
+    "runtime_ra1/handoff.py": {
+      "sha256": "114b080f8750506a59a524c184a002c1133ebba734b09ecafd1d63d740ec1fd5",
+      "bytes": 12456
+    },
+    "runtime_ra1/handoff_compatibility.json": {
+      "sha256": "4f0b8f4ed5b33d659657eafd09bc1962e9b7b6f4730f27f0739e1166b861a69f",
+      "bytes": 803
+    },
+    "runtime_ra1/handoff_schema.sql": {
+      "sha256": "ecf005419cdc5782873c8bc1220d3a429b37202d10eeb353d4a56512a4821e4b",
+      "bytes": 7104
+    },
+    "runtime_ra1/handoff_storage.py": {
+      "sha256": "dfaf59f92710e775d7255f38e9a722b3cada166865b3ddd44654b1639ff83ac9",
+      "bytes": 2916
+    },
+    "spikes/p4d_ra1_s6/__init__.py": {
+      "sha256": "c339c4fba91d93e79aaafaab581b14e4631df2a75acf4053590c2479a8efe31c",
+      "bytes": 84
+    },
+    "spikes/p4d_ra1_s6/cases.py": {
+      "sha256": "2e05bb097ba745322f411f2623bde11bd441c6dfaec4ee23b202fa28eafea5c5",
+      "bytes": 16012
+    },
+    "spikes/p4d_ra1_s6/run.py": {
+      "sha256": "f88dbe22a690293eeb14d80edeeb1dbd31c69694b979b1c268279a1c62cc441b",
+      "bytes": 5254
+    }
+  },
+  "snapshotComparison": "NEW",
+  "failures": [],
+  "fullP4D": "OPEN",
+  "productMilestones": "7/12",
+  "humanDecision": "pending"
+}

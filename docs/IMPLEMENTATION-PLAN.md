@@ -1,3 +1,9 @@
+# Hiện hành — RA1-S6 protected assessor acquisition, 02/12/2026
+
+Tiếp clean S5-B a33c09f đã push bằng [S6](RA1-S6-RESULTS.md), [review](ra1-s6-results/review.json), [handoff](NEXT-SESSION-POST-RA1-S6.md). Fresh handoff_only profile có actual recipient-owned confidential wire copies≤4096B/64KiB cả envelope, đúng intended assessor credential/epoch, original routing và current source/config/registry/work/ledger/issuance/deadline. Generic metadata dispatch deny; fresh protected reacquisition chỉ immutable read. Chỉ DONE sau latest exact-package CLEAN.
+
+R001–006 sửa recipient usability/lifecycle, gateway routing replacement và original-gateway metadata auth, caller-before-spend và EOF under mutex, immutable original UTC expiry và effective diagnostic byte eligibility. Current campaign21groups/regression99/sourcepins/DBSTOPPED theo evidence/review; không actual process/network hoặc assessment/publication. Tiếp guarded normal assessment_accept + RA1 linkage cùng unit, worker-only receipt và guarded submit/publication/replay, rồi fresh app/read/export profile và full I/A. 27fullI/A NOTRUN,7/12≈58,3%, full S5/P3-B/P4-D/P4-E/P5/P6 OPEN, human pending; không product gate closure bằng DONE của S6.
+
 # Hiện hành — RA1-S5-B original response và private candidate, 02/12/2026
 
 Heartbeat tiếp tục sau quota reset0% từ S5-A 4ebff411 đã push/sạch. [Kết quả](RA1-S5B-RESULTS.md), [review](ra1-s5b-results/review.json) và [handoff](NEXT-SESSION-POST-RA1-S5B.md) xác định scope response_only: original-channel unique Admin-enrolled response, three frozen decoders, S5-A accounting, full-scope private candidate record/packet và read-only metadata replay. Không assessor acquisition/acceptance/submit/report hoặc guarded application profile; chỉ DONE sau latest exact-package CLEAN.

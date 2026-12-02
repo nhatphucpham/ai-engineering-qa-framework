@@ -1,0 +1,12 @@
+{
+  "files": {
+    "runtime_ra1/handoff.py": "e7174d770cddbd72bc65b4b6c203117bec30971f9c03d99edc57b7c1d8b77674",
+    "runtime_ra1/handoff_schema.sql": "ecf005419cdc5782873c8bc1220d3a429b37202d10eeb353d4a56512a4821e4b",
+    "runtime_ra1/handoff_storage.py": "dfaf59f92710e775d7255f38e9a722b3cada166865b3ddd44654b1639ff83ac9",
+    "runtime_ra1/response.py": "9745a1cb6f1f8c6f175cc58bbe3e7650ce2296fe35608130de03835175e980d0",
+    "runtime_ra1/response_compatibility.json": "09c2689d0b65464ee4214ae89555878accfe239ca5d35bc9beddabbd99921605",
+    "runtime_ra1/response_schema.sql": "ecf005419cdc5782873c8bc1220d3a429b37202d10eeb353d4a56512a4821e4b",
+    "runtime_ra1/response_storage.py": "78b53257e8a71051924c3aa4cc713851cb6544b9a63e442e6d9d7d7738ebace6"
+  },
+  "version": "ra1-handoff-foundation-1.0.0"
+}
