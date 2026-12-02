@@ -1,3 +1,9 @@
+# Hiện hành — Tiếp tự động sau reset, S5-B response/record, 02/12/2026
+
+Quota phiên trở về0%, weekly50%; heartbeat thực tiếp từ clean S5-A 4ebff411 đã push, giữ quyền tự commit/push PASS+CLEAN. Chọn original-channel unique response/3port normalization/private record đúng handoff S5-A; chưa gộp intended-assessor handoff và guarded application acceptance/publication chưa có. [S5-B](RA1-S5B-RESULTS.md) không tự là full I/A.
+
+Review R001–005 siết full public-version packet và original record commitment, current account/phase/packet coherence, trusted contradiction không bị pending giấu, explicit elapsed/cancel khác thiếu/hỏng proof, sealed duplicate binding và model echo độc lập usage. R1PASS27 giữ nguyên trước final fixes; current campaign/regression/pins/DBSTOPPED do review/snapshot quyết định. Không sửa old source/fixture/history; full27I/A NOTRUN,7/12 và human pending giữ nguyên. No realprovider/QA/native/install/pilot/publish/stack-target approval.
+
 # Hiện hành — S5 accounting prerequisite riêng, 02/12/2026
 
 User giao tiếp tục đến khi hoàn thành và tự chạy khi limit reset; giữ quyền commit/push từng PASS+CLEAN slice. Tiếp S4 d65e556 bằng [S5-A](RA1-S5A-RESULTS.md) accounting_only thay vì gộp response/candidate khi pending/incident reducer chưa kiểm được. Lý do: observation pending phải fence trước khi sử dụng và incident phải durable trước safe error; S5-B sẽ gắn response/mappers vào cùng authority đã kiểm.

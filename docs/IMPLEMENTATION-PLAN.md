@@ -1,3 +1,9 @@
+# Hiện hành — RA1-S5-B original response và private candidate, 02/12/2026
+
+Heartbeat tiếp tục sau quota reset0% từ S5-A 4ebff411 đã push/sạch. [Kết quả](RA1-S5B-RESULTS.md), [review](ra1-s5b-results/review.json) và [handoff](NEXT-SESSION-POST-RA1-S5B.md) xác định scope response_only: original-channel unique Admin-enrolled response, three frozen decoders, S5-A accounting, full-scope private candidate record/packet và read-only metadata replay. Không assessor acquisition/acceptance/submit/report hoặc guarded application profile; chỉ DONE sau latest exact-package CLEAN.
+
+R001–005 sửa exact public packet version/heldfields và record issuance anchor, contradiction qua pending gate, missing/integrity proof khác expiry, sealed binding và model precedence. R1 PASS27 trước final fixes giữ nguyên; final campaign R2 và regression99 theo evidence hiện hành, DB cuối STOPPED. Tiếp protected intended-assessor handoff rồi guarded assessment/worker publication/linkage/replay và imported read/export/application profile, sau đó actual full I/A. 27fullI/A NOTRUN,7/12≈58,3%, full P3-B/P4-D/P4-E/P5/P6 OPEN, human pending; S5-B DONE không đóng full S5/product.
+
 # Hiện hành — RA1-S5-A accounting trước response, 02/12/2026
 
 Baseline S4 thực d65e556 đã push và sạch đầu slice. Tách S5-A accounting_only vì cần kiểm pending/reservation/incident trước candidate normalization; [kết quả](RA1-S5A-RESULTS.md), [review](ra1-s5a-results/review.json), [handoff](NEXT-SESSION-POST-RA1-S5A.md) ghi exact snapshot. Chỉ DONE đúng scope sau final CLEAN, không full S5. Fresh schema có original-channel Admin-enrolled usage observations, issuance anchor trong sink receipt transaction, accounting RPC/CAS/idempotency, unknown giữ reservation, valid settle và sticky incident. Không mapper/response/candidate/report.

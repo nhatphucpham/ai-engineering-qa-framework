@@ -610,3 +610,22 @@
 /spikes/p4d_ra1_s5a/__init__.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /spikes/p4d_ra1_s5a/cases.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /spikes/p4d_ra1_s5a/run.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# RA1-S5-B exact authored byte paths
+/docs/NEXT-SESSION-POST-RA1-S5B.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/RA1-S5B-RESULTS.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-s5b-results/baseline.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-s5b-results/regression-r1.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-s5b-results/review.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-s5b-results/s5b-20261202-r1.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-s5b-results/s5b-20261202-r2.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-s5b-results/snapshot-r1.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-s5b-results/verify.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/runtime_ra1/RESPONSE-S5B.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/runtime_ra1/response.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/runtime_ra1/response_compatibility.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/runtime_ra1/response_schema.sql -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/runtime_ra1/response_storage.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/spikes/p4d_ra1_s5b/__init__.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/spikes/p4d_ra1_s5b/cases.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/spikes/p4d_ra1_s5b/run.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

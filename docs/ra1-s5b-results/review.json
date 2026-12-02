@@ -1,0 +1,105 @@
+{
+  "version": "ra1-s5b-review-1.0.0",
+  "status": "DONE",
+  "verdict": "CLEAN",
+  "scope": "S5-B original-channel authored response/normalization/private candidate record only; no guarded assessor acquisition/acceptance/publication or full I/A",
+  "baseline": "4ebff411ed4991c94b0e5e5822bc4e409871b161",
+  "reviewer": {
+    "agent": "/root/review_ra1",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "high",
+    "independent": true
+  },
+  "currentSnapshot": "snapshot-r1.json",
+  "rounds": [
+    {
+      "round": "Draft source",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "RA1S5B-R001",
+        "RA1S5B-R002",
+        "RA1S5B-R003",
+        "RA1S5B-R004",
+        "RA1S5B-R005"
+      ]
+    },
+    {
+      "round": "R1 source rereview",
+      "verdict": "FINDINGS",
+      "closedFindingIds": [
+        "RA1S5B-R002",
+        "RA1S5B-R004",
+        "RA1S5B-R005"
+      ],
+      "openFindingIds": [
+        "RA1S5B-R001",
+        "RA1S5B-R003"
+      ],
+      "evidence": "R1PASS27 before final issuance-anchor and missing-time fixes; retained"
+    },
+    {
+      "round": "Final full package",
+      "verdict": "CLEAN",
+      "snapshot": "snapshot-r1.json",
+      "sha256": "50d2609e1b60bb345ba6d02b4d0104d63c816e0edbc416e456d53f6585e8b14a",
+      "closedFindingIds": [
+        "RA1S5B-R001",
+        "RA1S5B-R002",
+        "RA1S5B-R003",
+        "RA1S5B-R004",
+        "RA1S5B-R005"
+      ],
+      "newOrReopenedFindings": [],
+      "evidence": "Independent verifier PASS/MATCH;946baseline943same+3bytepreservingedits/125currentR2pins/11links;29groupsPASS187.160s/DBSTOPPED;99regressionPASS0fail/error/skip"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RA1S5B-R001",
+      "severity": "high",
+      "problem": "Incomplete public packet/replay/phase integrity and coherently rehashed sibling assessment replacement",
+      "fix": "Public API version plus exact held packet reconstruction; row/record/ledger coherence; same-unit immutable-in-runtime record issuance anchor; B18/B23",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S5B-R002",
+      "severity": "high",
+      "problem": "Pending accounting blocked newly contradictory response before durable incident",
+      "fix": "Detect contradiction independently; bypass pending candidate gate only for authoritative contradiction; same reducer commit before safe error; B19",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S5B-R003",
+      "severity": "high",
+      "problem": "Integrity or missing time proof treated as ordinary expiry and consumed sole response",
+      "fix": "Only explicit cancellation or non-null elapsed deadline permits history-only path; errors/missingproof rollback and retain response/reservation; B20/B24",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S5B-R004",
+      "severity": "high",
+      "problem": "Mutable duplicated binding could reassign assessor or expected bundle authority",
+      "fix": "Admission seals all top binding fields in offer scope.responsePins; mutation/read/replay verify canonical equality and original snapshot; enrolled alternate assessor negative B21",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S5B-R005",
+      "severity": "medium",
+      "problem": "Unknown/over-bound usage skipped success-only model echo check",
+      "fix": "Check echo on candidate_received independently before budget gate; preserve failure precedence and unsupported while handling accounting separately; B04/B05/B22",
+      "status": "CLOSED"
+    }
+  ],
+  "fullRA1CasesExecuted": 0,
+  "fullRA1CasesNotRun": 27,
+  "fullS5": "OPEN",
+  "fullP4D": "OPEN",
+  "productMilestones": "7/12",
+  "humanDecision": "pending",
+  "gitAuthorization": "Continue and commit/push each independently CLEAN slice",
+  "automationId": "ti-p-t-c-qa-framework",
+  "finalSnapshot": {
+    "path": "docs/ra1-s5b-results/snapshot-r1.json",
+    "sha256": "50d2609e1b60bb345ba6d02b4d0104d63c816e0edbc416e456d53f6585e8b14a"
+  }
+}
