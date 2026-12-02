@@ -1,3 +1,7 @@
+# Hiện hành — RA1-S8-A assigned-worker digest receipt, 02/12/2026
+
+Fresh worker_receipt_only profile bổ sung current assigned-worker reasoning_worker_receipt sau actual endpoint→normal acceptance. Original/current worker/epoch/gateway/source/config/grant authority trước phase, sealed base versions, accepted issuance/ledger/no pending/incident; chỉ stored assessment_digest và no effect. First/repeat metadata bỏ historical work expiry/cancel theo protocol; publication cần fresh work authority. [Results](RA1-S8A-RESULTS.md), [review](ra1-s8a-results/review.json), [handoff](NEXT-SESSION-POST-RA1-S8A.md). R1PASS18 retained trước gateway expiry fix; final R2/99regression/current pins/DBSTOPPED theo evidence. DONE chỉ khi exact latest independent CLEAN. Tiếp S8-B guarded worker_submit/publication/replay rồi S9 explicit read/export và full I/A.27NOTRUN,7/12≈58.3%, full S5/RA1/P3-B/P4-D/P4-E/P5/P6 OPEN, human pending.
+
 # Hiện hành — RA1-S7 normal guarded assessment acceptance, 02/12/2026
 
 Tiếp clean S6 b54befe đã push bằng [S7](RA1-S7-RESULTS.md), [review](ra1-s7-results/review.json), [handoff](NEXT-SESSION-POST-RA1-S7.md). Fresh acceptance_only GuardedApplication giữ public bodies1.1/private RA1 riêng: actual endpoint EOF body → normal assessment_accept, full current proof/no pending/incident, independent server packet freeze, frozen base assessment/run event và anchored RA linkage/accepted phase trong cùng unit/witness. Only DONE sau latest exact-package CLEAN.

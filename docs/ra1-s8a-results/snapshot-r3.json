@@ -1,0 +1,105 @@
+{
+  "version": "ra1-s8a-snapshot-1.0.0",
+  "status": "PASS",
+  "baselineFiles": 1002,
+  "unchangedFiles": 999,
+  "bytePreservingEdits": [
+    ".gitattributes",
+    "docs/DECISION-LOG.md",
+    "docs/IMPLEMENTATION-PLAN.md"
+  ],
+  "workerReceiptGroups": 18,
+  "campaignSourcePins": 154,
+  "regressionTests": 99,
+  "runtimeAcceptanceCasesExecuted": 0,
+  "runtimeAcceptanceCasesNotRun": 27,
+  "databaseFinalStatus": "STOPPED",
+  "links": 13,
+  "payload": {
+    ".gitattributes": {
+      "sha256": "e4d3b7bd66ee9ed9eb16e52aa5fa347859cf1a4d7bcd1348a94c00c40e303959",
+      "bytes": 74574
+    },
+    "docs/DECISION-LOG.md": {
+      "sha256": "b29a7dd31880d45cb40d19743fed0ec6e99d30e4995b023b5ff6be262c582a68",
+      "bytes": 75754
+    },
+    "docs/IMPLEMENTATION-PLAN.md": {
+      "sha256": "d2606da969dc4d635cd15058ff920c1437597083384627090713cb09d9f57acc",
+      "bytes": 57447
+    },
+    "docs/NEXT-SESSION-POST-RA1-S8A.md": {
+      "sha256": "49070e8d5a2a589b077b23f4e286a5040bcc94ecae03119694b26fc1aa7e2073",
+      "bytes": 2756
+    },
+    "docs/RA1-S8A-RESULTS.md": {
+      "sha256": "263216260d4b6d75e9b02bd419791fb04a9a88e36966a28cc4f920efeb54601b",
+      "bytes": 3782
+    },
+    "docs/ra1-s8a-results/baseline.json": {
+      "sha256": "38b6f13992a2feba570a5e3b1406d94680cb63cbdd3a31204e69168ebc16e19c",
+      "bytes": 159939
+    },
+    "docs/ra1-s8a-results/regression-r1.json": {
+      "sha256": "b18264f20bd8d2c6171e12c6d5b8c53e9f506cfbce921a4c24d492092c9d3031",
+      "bytes": 27932
+    },
+    "docs/ra1-s8a-results/s8a-20261202-r1.json": {
+      "sha256": "a5c2f5f06178cd51a7fff054cb0c069ccfd38fe27df34a5669d0e0049e8a48ea",
+      "bytes": 35532
+    },
+    "docs/ra1-s8a-results/s8a-20261202-r2.json": {
+      "sha256": "24167c40542e56e3eea597f840fe58158a93a9a96cddc180e1b45db504d94572",
+      "bytes": 35575
+    },
+    "docs/ra1-s8a-results/snapshot-r1.json": {
+      "sha256": "b960c91f1497205c885f86bca085aeff370c905c917948c697a0f58768d85852",
+      "bytes": 3419
+    },
+    "docs/ra1-s8a-results/snapshot-r2.json": {
+      "sha256": "9c4e1c8ed602339fb7d0a5646bb0fca601fff685f7bc8b303bb505348e45ef75",
+      "bytes": 3526
+    },
+    "docs/ra1-s8a-results/verify.py": {
+      "sha256": "b9523c7085d3bc33b0ec66974aa2b97fef4b5fafbc235c35c39ea05bca178f28",
+      "bytes": 8493
+    },
+    "runtime_ra1/WORKER-RECEIPT-S8A.md": {
+      "sha256": "c021fb156889bd8de428cf887bebf548171726f8e6fee53cb1ac3ca9a31acf7d",
+      "bytes": 2836
+    },
+    "runtime_ra1/worker_receipt.py": {
+      "sha256": "e0aa47d576da237eaccb90f733a8f3d97de43c24bc1bb72d8093b2a0c7961299",
+      "bytes": 7957
+    },
+    "runtime_ra1/worker_receipt_compatibility.json": {
+      "sha256": "e242892d4808aa7e23b9dd358c6b70e2ee95fb075c005a61d0adf08d32b36c7c",
+      "bytes": 839
+    },
+    "runtime_ra1/worker_receipt_schema.sql": {
+      "sha256": "ec0f414fc553fe2f87fc706014073bcae7c7ced73df3cb00ba928b13c07173a4",
+      "bytes": 8292
+    },
+    "runtime_ra1/worker_receipt_storage.py": {
+      "sha256": "2c4c603e5e2b7c0b3b9a2d5af278c8cda48d9a4135510e3ecd571919f9b74548",
+      "bytes": 2998
+    },
+    "spikes/p4d_ra1_s8a/__init__.py": {
+      "sha256": "a5b11cbaebb93de04a70ff461552533bca47079c16594f8182b7a9b9b1e68358",
+      "bytes": 87
+    },
+    "spikes/p4d_ra1_s8a/cases.py": {
+      "sha256": "041b237de80b47deef98e755c9c9ad668260bb9ea4f31daadc014b8d312d29e7",
+      "bytes": 13783
+    },
+    "spikes/p4d_ra1_s8a/run.py": {
+      "sha256": "0d472dda2b8cca158a9bd38cc0b555b585152449de4feba00458ed3353ef9f27",
+      "bytes": 5727
+    }
+  },
+  "snapshotComparison": "NEW",
+  "failures": [],
+  "fullP4D": "OPEN",
+  "productMilestones": "7/12",
+  "humanDecision": "pending"
+}

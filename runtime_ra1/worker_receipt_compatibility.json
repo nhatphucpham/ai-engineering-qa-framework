@@ -1,0 +1,12 @@
+{
+  "version": "ra1-worker-receipt-foundation-1.0.0",
+  "files": {
+    "runtime_ra1/acceptance_storage.py": "05e277a2dc37c25647a2160a1234c4198cd9861da1e0b7ac51487b0f959c318e",
+    "runtime_ra1/acceptance_schema.sql": "ec0f414fc553fe2f87fc706014073bcae7c7ced73df3cb00ba928b13c07173a4",
+    "runtime_ra1/acceptance_compatibility.json": "093dc2f93ffbd8b019be6a373fe28d8fbe5d90ac38f0530269eab96a40ae912d",
+    "runtime_ra1/acceptance.py": "a206a4ae6588a45615926cbfcf8925a5cbccef87c8911bfd8bb884fc0468fcde",
+    "runtime_ra1/worker_receipt_storage.py": "2c4c603e5e2b7c0b3b9a2d5af278c8cda48d9a4135510e3ecd571919f9b74548",
+    "runtime_ra1/worker_receipt_schema.sql": "ec0f414fc553fe2f87fc706014073bcae7c7ced73df3cb00ba928b13c07173a4",
+    "runtime_ra1/worker_receipt.py": "e0aa47d576da237eaccb90f733a8f3d97de43c24bc1bb72d8093b2a0c7961299"
+  }
+}

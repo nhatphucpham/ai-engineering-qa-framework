@@ -1,0 +1,111 @@
+{
+  "version": "ra1-s8a-review-1.0.0",
+  "status": "DONE",
+  "verdict": "CLEAN",
+  "scope": "S8-A worker_receipt_only; no publication/read profile/full I-A",
+  "baseline": "7a5c33531a63e6966c3d0af2fa8797796332eef1",
+  "reviewer": {
+    "agent": "/root/review_ra1",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "high",
+    "independent": true
+  },
+  "currentSnapshot": "snapshot-r4.json",
+  "rounds": [
+    {
+      "round": "Draft source",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "RA1S8A-R001",
+        "RA1S8A-R002"
+      ]
+    },
+    {
+      "round": "R1 current source",
+      "verdict": "FINDINGS",
+      "closedFindingIds": [
+        "RA1S8A-R002"
+      ],
+      "openFindingIds": [
+        "RA1S8A-R001"
+      ],
+      "evidence": "R1 PASS18; R001 gateway expiry after phase still open, fixed for R2"
+    },
+    {
+      "round": "R2 source fixes",
+      "verdict": "SOURCE_CLEAN_PACKAGE_PENDING",
+      "closedFindingIds": [
+        "RA1S8A-R001",
+        "RA1S8A-R002"
+      ],
+      "evidence": "Reviewer verified live-gateway SQL/W08 and seven current compatibility pins; R2PASS18/142.311s/154pins/DBSTOPPED;99regressionPASS0/0/0"
+    },
+    {
+      "round": "Root package verification",
+      "verdict": "FAIL_FIXED_RETAINED",
+      "evidence": "snapshot-r1 FAIL attributes/self capture future link; r2 FAIL attributes after root script default-decoding error interrupted edits. Both retained; explicit UTF-8 and exact attrs corrected for r3"
+    },
+    {
+      "round": "Final package r3",
+      "verdict": "FINDINGS",
+      "snapshot": "snapshot-r3.json",
+      "sha256": "61c49fb615cb57b6d703ddc8df33a9bd04f9c400a89c353226446fc4b1419bd6",
+      "closedFindingIds": [
+        "RA1S8A-R001",
+        "RA1S8A-R002"
+      ],
+      "newFindingIds": [
+        "RA1S8A-R003"
+      ],
+      "evidence": "Verifier PASS/MATCH18/154/99/DBSTOPPED; four results mojibake sequences, no runtime changes required"
+    },
+    {
+      "round": "Final exact package r4",
+      "verdict": "CLEAN",
+      "snapshot": "snapshot-r4.json",
+      "sha256": "2e25704c9a83ea2d0d8b4e70a9409ca066d51df54bbd4da0856878099365aa34",
+      "closedFindingIds": [
+        "RA1S8A-R001",
+        "RA1S8A-R002",
+        "RA1S8A-R003"
+      ],
+      "newOrReopenedFindings": [],
+      "evidence": "Independent PASS/MATCH1002/999+3/13links;R2PASS18/142.311s/154pins;99regression0/0/0;DBSTOPPED"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RA1S8A-R001",
+      "severity": "high",
+      "status": "CLOSED",
+      "problem": "Result/phase proof preceded current assignment/grant/source and gateway expiry authority",
+      "fix": "Actual current worker first; original/current routing/gateway/config/source/grant before phase; live gateway filter; W08/W09/W15 exact safe denials"
+    },
+    {
+      "id": "RA1S8A-R002",
+      "severity": "high",
+      "status": "CLOSED",
+      "problem": "Coherent successor mutable base tuple could adopt old acceptance",
+      "fix": "Compare current config/run/RA base plus offer target/policyPin to sealed scope versions; W14"
+    },
+    {
+      "id": "RA1S8A-R003",
+      "severity": "medium",
+      "status": "CLOSED",
+      "problem": "Four literal mojibake sequences in results file after default decode/rewrite",
+      "fix": "Replace heading dash, two arrows and approximation with ASCII; retain all old captures"
+    }
+  ],
+  "fullRA1CasesExecuted": 0,
+  "fullRA1CasesNotRun": 27,
+  "fullS5": "OPEN",
+  "fullP4D": "OPEN",
+  "productMilestones": "7/12",
+  "humanDecision": "pending",
+  "gitAuthorization": "Continue and commit/push each independently CLEAN slice",
+  "automationId": "ti-p-t-c-qa-framework",
+  "finalSnapshot": {
+    "path": "docs/ra1-s8a-results/snapshot-r4.json",
+    "sha256": "2e25704c9a83ea2d0d8b4e70a9409ca066d51df54bbd4da0856878099365aa34"
+  }
+}

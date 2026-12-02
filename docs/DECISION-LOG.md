@@ -1,3 +1,7 @@
+# Hiện hành — Tách S8-A receipt trước publication, 02/12/2026
+
+Tiếp clean/pushed S7 7a5c335 với quyền user tự commit/push PASS+CLEAN và hourly resume. Chọn bounded worker receipt prerequisite trước S8-B publication để kiểm current assigned-worker digest acquisition riêng; chưa full S8 gate. Điều chỉnh chữ work trong handoff S7: protocol metadata receipt cho first/repeat sau historical work expiry/cancel nhưng current credential/grant/service/gateway/source còn bắt buộc; publication là new work kiểm deadlines riêng. R001 authorization-before-phase/gateway expiry và R002 coherent successor tuple→sealed scope đã sửa, giữ history R1 và current R2 evidence; only exact latest CLEAN closes slice. [Results](RA1-S8A-RESULTS.md). Không old source/fixture/evidence changes, uncertainty repair, realprovider/QA/native/install/pilot/publish/stack-target approval;27I/A NOTRUN,7/12/human pending giữ nguyên.
+
 # Hiện hành — S7 acceptance sau actual private handoff, 02/12/2026
 
 S6 b54befe đã push và remote/HEAD sạch; giữ quyền user tự commit/push từng PASS+CLEAN slice. Chọn [S7](RA1-S7-RESULTS.md) normal assessment_accept trước worker publication, vì acceptance linkage phải phát sinh cùng base assessor row/event từ actual endpoint body, không pre-authored golden/direct DB acceptance. Fresh profile giữ public1.1 và đóng worker/content release tới guarded bước sau.
