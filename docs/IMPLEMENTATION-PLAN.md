@@ -1,3 +1,9 @@
+# Hiện hành — RA1-S7 normal guarded assessment acceptance, 02/12/2026
+
+Tiếp clean S6 b54befe đã push bằng [S7](RA1-S7-RESULTS.md), [review](ra1-s7-results/review.json), [handoff](NEXT-SESSION-POST-RA1-S7.md). Fresh acceptance_only GuardedApplication giữ public bodies1.1/private RA1 riêng: actual endpoint EOF body → normal assessment_accept, full current proof/no pending/incident, independent server packet freeze, frozen base assessment/run event và anchored RA linkage/accepted phase trong cùng unit/witness. Only DONE sau latest exact-package CLEAN.
+
+R001–004 sửa historical source consent, two-direction phase/base/link, nested caller mutation và exact code/schema/instruction dependency closure. Historical R1PASS17/R2PASS18 giữ nguyên; final R3/campaign/sourcepins/99regression/DBSTOPPED theo review. Worker receipt/submit/publication và legacy imported content chưa mở. Tiếp guarded worker receipt/publication/replay rồi explicit app/read/export profile và full actual I/A.27fullI/A NOTRUN,7/12≈58,3%, full S5/P3-B/P4-D/P4-E/P5/P6 OPEN, human pending.
+
 # Hiện hành — RA1-S6 protected assessor acquisition, 02/12/2026
 
 Tiếp clean S5-B a33c09f đã push bằng [S6](RA1-S6-RESULTS.md), [review](ra1-s6-results/review.json), [handoff](NEXT-SESSION-POST-RA1-S6.md). Fresh handoff_only profile có actual recipient-owned confidential wire copies≤4096B/64KiB cả envelope, đúng intended assessor credential/epoch, original routing và current source/config/registry/work/ledger/issuance/deadline. Generic metadata dispatch deny; fresh protected reacquisition chỉ immutable read. Chỉ DONE sau latest exact-package CLEAN.

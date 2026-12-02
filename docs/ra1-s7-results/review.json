@@ -1,0 +1,105 @@
+{
+  "version": "ra1-s7-review-1.0.0",
+  "status": "DONE",
+  "verdict": "CLEAN",
+  "scope": "S7 guarded normal assessment acceptance only; no worker receipt/submit/publication/read profile/full I-A",
+  "baseline": "b54befe5d61813b02321a35168a23af9ca330147",
+  "reviewer": {
+    "agent": "/root/review_ra1",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "high",
+    "independent": true
+  },
+  "currentSnapshot": "snapshot-r1.json",
+  "rounds": [
+    {
+      "round": "Draft source",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "RA1S7-R001",
+        "RA1S7-R002",
+        "RA1S7-R003"
+      ]
+    },
+    {
+      "round": "R1 source/dependency audit",
+      "verdict": "FINDINGS",
+      "closedFindingIds": [
+        "RA1S7-R001",
+        "RA1S7-R002",
+        "RA1S7-R003"
+      ],
+      "newFindingIds": [
+        "RA1S7-R004"
+      ]
+    },
+    {
+      "round": "R2 closure/current source",
+      "verdict": "SOURCE_ADDRESSED_PACKAGE_PENDING",
+      "evidence": "R1PASS17/110.554s;R2PASS18/112.907s; final57-path compatibility+actual8schema/instruction pins nowR3; docs distinguish actual audience from S6 epoch probe"
+    },
+    {
+      "round": "Pre-reset final package",
+      "verdict": "CLEAN_MESSAGE_THEN_LIMIT",
+      "snapshot": "snapshot-r1.json",
+      "sha256": "af53197baa05716b22ce8706585c33b93d826cb783602dc3a7a32a1db675941e",
+      "evidence": "Explicit CLEAN message emitted; turn then hit usage limit, reconfirmed after reset without file changes"
+    },
+    {
+      "round": "Post-reset final exact package",
+      "verdict": "CLEAN",
+      "snapshot": "snapshot-r1.json",
+      "sha256": "af53197baa05716b22ce8706585c33b93d826cb783602dc3a7a32a1db675941e",
+      "closedFindingIds": [
+        "RA1S7-R001",
+        "RA1S7-R002",
+        "RA1S7-R003",
+        "RA1S7-R004"
+      ],
+      "newOrReopenedFindings": [],
+      "evidence": "Independent verifier PASS/MATCH984baseline981same+3preservingedits/147currentpins/57startup/12links;R3PASS18/109.317s/40guardedrequests/DBSTOPPED;99regressionPASS0/0/0"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RA1S7-R001",
+      "severity": "high",
+      "problem": "Accepted receipt history omitted original safe offer source subset from current consent",
+      "fix": "Require original safe artifact subset and derivation/port authorization in current history scope; S708",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S7-R002",
+      "severity": "high",
+      "problem": "Phase/base/link coherence only validated accepted direction, allowing regressed/orphan candidate reads",
+      "fix": "Two-direction phase integrity in retained candidate proof and authorized diagnostics; orphan normal acceptance denied; S711",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S7-R003",
+      "severity": "high",
+      "problem": "Compared caller-owned nested objects reused downstream could poison committed linkage after frozen row write",
+      "fix": "Independent parsed server packet for all frozen arguments/link payload; verify actual base+anchored link before commit; S710",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S7-R004",
+      "severity": "medium",
+      "problem": "Startup compatibility omitted schemas and instructions read by frozen validators",
+      "fix": "Exact57 code/data compatibility pins including7schemas+HOST instructions;8 explicit campaign pins; copied drift probe S716",
+      "status": "CLOSED"
+    }
+  ],
+  "fullRA1CasesExecuted": 0,
+  "fullRA1CasesNotRun": 27,
+  "fullS5": "OPEN",
+  "fullP4D": "OPEN",
+  "productMilestones": "7/12",
+  "humanDecision": "pending",
+  "gitAuthorization": "Continue and commit/push each independently CLEAN slice",
+  "automationId": "ti-p-t-c-qa-framework",
+  "finalSnapshot": {
+    "path": "docs/ra1-s7-results/snapshot-r1.json",
+    "sha256": "af53197baa05716b22ce8706585c33b93d826cb783602dc3a7a32a1db675941e"
+  }
+}
