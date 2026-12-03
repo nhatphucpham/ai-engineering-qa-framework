@@ -1,0 +1,121 @@
+{
+  "version": "ra1-s9-review-1.0.0",
+  "status": "DONE",
+  "verdict": "CLEAN",
+  "scope": "S9 read_delivery_only; no HTTP/process/full I-A",
+  "baseline": "b3aede8d790df5ccc679b1643b0a918b9d400a27",
+  "reviewer": {
+    "agent": "/root/review_ra1",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "high",
+    "independent": true
+  },
+  "currentSnapshot": "snapshot-r1.json",
+  "rounds": [
+    {
+      "round": "Draft source",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "RA1S9-R001",
+        "RA1S9-R002",
+        "RA1S9-R003",
+        "RA1S9-R004"
+      ]
+    },
+    {
+      "round": "Client target review",
+      "verdict": "FINDINGS",
+      "closedFindingIds": [
+        "RA1S9-R001",
+        "RA1S9-R002",
+        "RA1S9-R003",
+        "RA1S9-R004"
+      ],
+      "newFindingIds": [
+        "RA1S9-R005"
+      ],
+      "evidence": "R1 ERROR12 first-password-change fixture retained; no runtime fix needed"
+    },
+    {
+      "round": "Revised source and consumer",
+      "verdict": "SOURCE_CLEAN_PACKAGE_PENDING",
+      "closedFindingIds": [
+        "RA1S9-R001",
+        "RA1S9-R002",
+        "RA1S9-R003",
+        "RA1S9-R004",
+        "RA1S9-R005"
+      ],
+      "evidence": "Reviewer verified seven pins, actual user password-change flow and all4roles; final campaign/package pending"
+    },
+    {
+      "round": "Actual R2 validation",
+      "verdict": "PASS_PACKAGE_REVIEW_PENDING",
+      "evidence": "R2PASS24/177.726s/169pins/30drivers/17assessments/17submits/DBSTOPPED;99regressionPASS0/0/0/37.099s"
+    },
+    {
+      "round": "Final exact package r1",
+      "verdict": "CLEAN",
+      "snapshot": "snapshot-r1.json",
+      "sha256": "edb7dd8eeea88f5881a9992c203b3430395318a7da154938acebd0f32a40c862",
+      "closedFindingIds": [
+        "RA1S9-R001",
+        "RA1S9-R002",
+        "RA1S9-R003",
+        "RA1S9-R004",
+        "RA1S9-R005"
+      ],
+      "newOrReopenedFindings": [],
+      "evidence": "Independent PASS/MATCH1042/1039+3/14links;R2PASS24/177.726s/169pins/30drivers/17assessments/17submits;99regression0/0/0;DBSTOPPED"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RA1S9-R001",
+      "severity": "high",
+      "status": "CLOSED",
+      "problem": "Concurrent calls could both use/burn one endpoint",
+      "fix": "Atomic locked one-use claim; only owning entry removes/finalizes; D15/D17"
+    },
+    {
+      "id": "RA1S9-R002",
+      "severity": "high",
+      "status": "CLOSED",
+      "problem": "Availability omitted full outer frame and newline cap",
+      "fix": "Shared bounded _envelope used by acquisition and diagnostic; D16"
+    },
+    {
+      "id": "RA1S9-R003",
+      "severity": "medium",
+      "status": "CLOSED",
+      "problem": "Malformed known operation lost label and error envelope lacked ok:false",
+      "fix": "Allowlisted op hint and exact safe private-style error; D21"
+    },
+    {
+      "id": "RA1S9-R004",
+      "severity": "high",
+      "status": "CLOSED",
+      "problem": "EOF had no actual recipient byte completeness/integrity proof",
+      "fix": "Compare actual framed bytes/count inside final authorized unit and complete only after successful exit; D18/D12/D13/D14"
+    },
+    {
+      "id": "RA1S9-R005",
+      "severity": "medium",
+      "status": "CLOSED",
+      "problem": "Consumer accepted internally mismatched report/run labels when enclosing hash recomputed",
+      "fix": "Compare manifest/view/outer IDs and request-visible targets; D08"
+    }
+  ],
+  "fullRA1CasesExecuted": 0,
+  "fullRA1CasesNotRun": 27,
+  "fullS5": "OPEN",
+  "fullP4D": "OPEN",
+  "productMilestones": "7/12",
+  "humanDecision": "pending",
+  "gitAuthorization": "Continue and commit/push each independently CLEAN slice",
+  "automationId": "ti-p-t-c-qa-framework",
+  "finalSnapshot": {
+    "path": "docs/ra1-s9-results/snapshot-r1.json",
+    "sha256": "edb7dd8eeea88f5881a9992c203b3430395318a7da154938acebd0f32a40c862"
+  }
+}

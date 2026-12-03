@@ -1,0 +1,12 @@
+{
+  "version": "ra1-read-foundation-1.0.0",
+  "files": {
+    "runtime_ra1/publication_storage.py": "f5eb2fb945f0d28ca4d4cdc47302e0c5924d3620e348bb1b37faaeee02284026",
+    "runtime_ra1/publication_schema.sql": "13a6af34ba2b66904e2515df5d4588f28c02bd0a3d277ea9755ac8364ce8a9b6",
+    "runtime_ra1/publication_compatibility.json": "29d329c1bd945de1c9386ffe210b7479b6cf0d6500dc106576fe04f55b9e41d0",
+    "runtime_ra1/publication.py": "f78567763ce94722dd02ad7630d1bca2b95bdcb6564d251f15e9fa3d11084915",
+    "runtime_ra1/read_storage.py": "0b00209f9270f743f027b82c5a956defccc31b1f3768c847f0522fc2a3d5f647",
+    "runtime_ra1/read_schema.sql": "13a6af34ba2b66904e2515df5d4588f28c02bd0a3d277ea9755ac8364ce8a9b6",
+    "runtime_ra1/read_delivery.py": "35f2334006a093fccdacc380adf7c1240537d70c31605b0ed6d908ee50c00cdb"
+  }
+}
