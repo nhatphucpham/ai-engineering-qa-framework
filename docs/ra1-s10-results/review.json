@@ -1,0 +1,170 @@
+{
+  "version": "ra1-s10-review-1.0.0",
+  "status": "DONE",
+  "verdict": "CLEAN",
+  "scope": "S10 reference_TLS_only; seeded assignment/collector; no full I-A gate",
+  "baseline": "d419b37d81f3da1d638b5a4c60b66514c51ce081",
+  "reviewer": {
+    "agent": "/root/review_ra1",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "high",
+    "independent": true
+  },
+  "rounds": [
+    {
+      "round": "Draft source",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "RA1S10-R001",
+        "RA1S10-R002",
+        "RA1S10-R003",
+        "RA1S10-R004",
+        "RA1S10-R005"
+      ]
+    },
+    {
+      "round": "R1 actual campaign",
+      "verdict": "ERROR",
+      "evidence": "ERROR5/127.206s/DBSTOPPED; cold missing-owner test expected E_UNRESOLVED but frozen Release._live explicitly emits E_DENIED. Corrected exact oracle, not implementation."
+    },
+    {
+      "round": "Actor isolation and timing review",
+      "verdict": "FINDINGS",
+      "newFindingIds": [
+        "RA1S10-R006",
+        "RA1S10-R007"
+      ],
+      "evidence": "Role-specific strict bootstrap fixed for R2; T13 suffix also matches HTTP header, so its timing oracle invalid."
+    },
+    {
+      "round": "R2 actual campaign",
+      "verdict": "ERROR",
+      "reopenedFindingIds": [
+        "RA1S10-R004"
+      ],
+      "evidence": "ERROR11/252.793s/DBSTOPPED at T10 shutdown 5s deadline. T13 not reached; R2 is not current source proof."
+    },
+    {
+      "round": "Quota checkpoint source fixes",
+      "verdict": "UNVERIFIED",
+      "evidence": "Explicit handler timeout2 overrides inherited StreamRequestHandler 10s setup; T13 parses actual nonzero chunks, compares complete accepted and independently received frame hash/count, no complete marker, actual expiry SQL. Syntax/7pins PASS; R3 NOT RUN."
+    },
+    {
+      "round": "R3 actual validation and independent runtime review",
+      "verdict": "RUNTIME_CLEAN_PACKAGE_PENDING",
+      "closedFindingIds": [
+        "RA1S10-R001",
+        "RA1S10-R002",
+        "RA1S10-R003",
+        "RA1S10-R004",
+        "RA1S10-R005",
+        "RA1S10-R006",
+        "RA1S10-R007"
+      ],
+      "evidence": "R3PASS15/309.058s/176currentpins/DBSTOPPED;T10 2.015627s drained/closeonce;T13 two7995byte peer=expected=sender/zero0markers, actualexpirywitness+111.443ms andpartialprefix300d;9 actor subprocess invocations withPIDreuse acrossports;99regression0/0/0"
+    },
+    {
+      "round": "Final exact package r1",
+      "verdict": "CLEAN",
+      "snapshot": "snapshot-r1.json",
+      "sha256": "7487f3dbbff69442856c16542834286c3f7ecdd86fc93b4a8e4df8afc26e57e5",
+      "closedFindingIds": [
+        "RA1S10-R001",
+        "RA1S10-R002",
+        "RA1S10-R003",
+        "RA1S10-R004",
+        "RA1S10-R005",
+        "RA1S10-R006",
+        "RA1S10-R007"
+      ],
+      "newOrReopenedFindings": [],
+      "evidence": "Independent final exact package CLEAN;R3PASS15/309.058s/176pins/DBSTOPPED;1057oldrawpreserved+3edits;actualT10/T13/PIDreuse limitations;99regression0/0/0"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RA1S10-R001",
+      "severity": "high",
+      "problem": "Provisional rejected admits retained volatile owner slots",
+      "fix": "Per-state serialization and retire only after healthy durable proof of no owned commit; uncertain/committed originals retained; pending T12 race",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S10-R002",
+      "severity": "high",
+      "problem": "Raw gateway enrollment exposed on network route",
+      "fix": "Removed from wire allowlists; host-only operator enrollment; T05 network closure measured",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S10-R003",
+      "severity": "high",
+      "problem": "Authority success consumer accepted incomplete/extra/wrong state payloads",
+      "fix": "Exact operation contracts, full candidate schemas/digests/target and record issuance state subset; T09 measured",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S10-R004",
+      "severity": "high",
+      "problem": "Unbounded shutdown/cancel/wrapper lifecycle; actual R2 drain still failed",
+      "fix": "Bounded cancel_safe capability, absolute5s, tracked sockets and admission gate/ownership restore; timeout2 override added after R2; T10 must rerun",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S10-R005",
+      "severity": "high",
+      "problem": "Read-only authority metadata sent without current release checks",
+      "fix": "Fresh diagnostic/worker scopes and full frame compare through TLS copies/EOF; T06 measured",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S10-R006",
+      "severity": "high",
+      "problem": "Worker raw lease sent to assessor/Viewer actor bootstrap",
+      "fix": "Role-specific parent messages and strict child field sets before certificate/socket; T02/T09 measured R2",
+      "status": "CLOSED"
+    },
+    {
+      "id": "RA1S10-R007",
+      "severity": "high",
+      "problem": "T13 final-body expiry predicate also matched HTTP headers",
+      "fix": "Parse nonzero chunk, sender body count/equality plus independent client fp payload capture/hash/count and no full0marker; current fix unrun",
+      "status": "CLOSED"
+    }
+  ],
+  "checkpoint_review": {
+    "reviewer": "/root/review_ra1",
+    "checkpoint": "checkpoint-r1.json",
+    "sha256": "1f123f2de19d582a9f8c127b44f7d71d2cb2b8f4debc94a041e6f1a38ae46b6b",
+    "verdict": "PENDING",
+    "payloadHashesVerified": 14,
+    "actual": "R1 ERROR5 and R2 ERROR11 ended with DB STOPPED. R2 failed T10 before T13. R3 has not run.",
+    "RA1S10-R004": "The handler now overrides the inherited socket timeout. The five-second shutdown still needs actual verification.",
+    "RA1S10-R007": "Sender and client now distinguish headers, nonzero body chunks and terminator. Before R3 require separate outer observation of the successful database expiry predicate. An exception in the server fault callback after the current last flag is set can otherwise produce the same incomplete reply without proving expiry.",
+    "scope": "Checkpoint review only. No runtime finding closed."
+  },
+  "checkpoint_review_r2": {
+    "reviewer": "/root/review_ra1",
+    "checkpoint": "checkpoint-r2.json",
+    "sha256": "a11cebe737f96502377121d0c01be6c1237da82a46baef5d07b50bb750f30b8b",
+    "payloadHashesVerified": 15,
+    "verdict": "READY_FOR_R3_RUNTIME_VERIFICATION",
+    "RA1S10-R004": "The handler overrides the inherited timeout. T10 must demonstrate bounded shutdown with an active request.",
+    "RA1S10-R007": "The outer expiry assertion requires a database clock sample after the complete sent body. The client body must equal the sent and expected bytes. The separate partial-marker test requires the exact observed prefix. T13 still requires actual evidence.",
+    "runtimeFindingsClosed": [],
+    "scope": "Source checkpoint only. The package remains PENDING."
+  },
+  "nextEvidence": "Exact package snapshot and independent review",
+  "fullRA1CasesExecuted": 0,
+  "fullRA1CasesNotRun": 27,
+  "fullS5": "OPEN",
+  "fullP4D": "OPEN",
+  "productMilestones": "7/12",
+  "humanDecision": "pending",
+  "automationId": "ti-p-t-c-qa-framework",
+  "currentSnapshot": "snapshot-r1.json",
+  "finalSnapshot": {
+    "path": "docs/ra1-s10-results/snapshot-r1.json",
+    "sha256": "7487f3dbbff69442856c16542834286c3f7ecdd86fc93b4a8e4df8afc26e57e5"
+  }
+}

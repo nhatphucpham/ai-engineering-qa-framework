@@ -1,0 +1,70 @@
+{
+  "version": "ra1-s10-checkpoint-1.0.0",
+  "status": "PENDING_NOT_DONE",
+  "head": "d419b37d81f3da1d638b5a4c60b66514c51ce081",
+  "currentCampaign": "R3 NOT RUN",
+  "databaseLastObserved": "STOPPED",
+  "payload": {
+    "docs/DECISION-LOG.md": {
+      "sha256": "6ae48a2f351f68089db8abbc9891ec7b2a678a4d81a1b009ac23faa655ba9ab7",
+      "bytes": 78476
+    },
+    "docs/IMPLEMENTATION-PLAN.md": {
+      "sha256": "8c888013bc6834c2243183ca9873d36e3866d5570a9a4b8745b38151b74560fa",
+      "bytes": 60041
+    },
+    "docs/NEXT-SESSION-RA1-S10-CHECKPOINT.md": {
+      "sha256": "e20f3e449cd1209ed859feafa78cfc6c0e014b09a35e01462fb5f7fa88e9ad2d",
+      "bytes": 5837
+    },
+    "docs/ra1-s10-results/baseline.json": {
+      "sha256": "618d5059a3ad6d7b8e6baf2d131058656e8aa6315c6b085878e19f6710ed6635",
+      "bytes": 168877
+    },
+    "docs/ra1-s10-results/regression-r1.json": {
+      "sha256": "47e975d34ae68876cf7ecdc756c74b60e3c933710ccd005dcd2ed1e5f9fc176b",
+      "bytes": 27932
+    },
+    "docs/ra1-s10-results/s10-20261203-r1.json": {
+      "sha256": "4b0ead56f302dac0b1f590a9ee50971bea7b38aff326135d5ab592285ba8316f",
+      "bytes": 41138
+    },
+    "docs/ra1-s10-results/s10-20261203-r2.json": {
+      "sha256": "f98b6d33d41664b13dee090d3f16c6a65ca1f9b2e29f87b226d9cd54b8285efc",
+      "bytes": 40361
+    },
+    "runtime_ra1/transport.py": {
+      "sha256": "86de940e929cfac160f7742625c2da0821ba18d0bbb2a742bb798dc244af1e82",
+      "bytes": 22294
+    },
+    "runtime_ra1/transport_client.py": {
+      "sha256": "358593b53d67dad3c223b1dbde2a4b32da948c5e63cff4ab4294a3c375926ff5",
+      "bytes": 13982
+    },
+    "runtime_ra1/transport_compatibility.json": {
+      "sha256": "b03ced282ce6c3896869e2a949ca010b2761e7fa71f5282da89d3c27775a1f86",
+      "bytes": 793
+    },
+    "spikes/p4d_ra1_s10/__init__.py": {
+      "sha256": "aa673e869a3b112cb6ef47a88754c038c5bb80fe198cca0667fd297f475244af",
+      "bytes": 56
+    },
+    "spikes/p4d_ra1_s10/actor.py": {
+      "sha256": "57249878c02e79a5ffd3f3960d796d2feb69a5df1c82d74bfebfa72a3333e677",
+      "bytes": 2894
+    },
+    "spikes/p4d_ra1_s10/cases.py": {
+      "sha256": "df3ffe65ac40ba00d6e9b08efd9c43bbb089c48c4ce373a01eae47590f4bd93f",
+      "bytes": 26288
+    },
+    "spikes/p4d_ra1_s10/run.py": {
+      "sha256": "17483c5c404e3cb334dfcecf304f5818d72681bfc73e697779edafe24c9932ff",
+      "bytes": 6206
+    }
+  },
+  "administrativeReviewExcluded": true,
+  "requiredOpenFindings": [
+    "RA1S10-R004",
+    "RA1S10-R007"
+  ]
+}

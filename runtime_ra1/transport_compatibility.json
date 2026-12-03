@@ -1,0 +1,12 @@
+{
+  "version": "ra1-loopback-tls-1.0.0",
+  "files": {
+    "runtime_ra1/read_storage.py": "0b00209f9270f743f027b82c5a956defccc31b1f3768c847f0522fc2a3d5f647",
+    "runtime_ra1/read_schema.sql": "13a6af34ba2b66904e2515df5d4588f28c02bd0a3d277ea9755ac8364ce8a9b6",
+    "runtime_ra1/read_compatibility.json": "8bfa2a4c29bee5fad3c162fb726985d35236c4e556b2c3ecfaa2bfc10bbe9288",
+    "runtime_ra1/read_delivery.py": "35f2334006a093fccdacc380adf7c1240537d70c31605b0ed6d908ee50c00cdb",
+    "runtime_candidate/transport.py": "9b27f7d6055cfb3dbc65db88f7faa92422b0f9e045ea5b1addcc39329d72d740",
+    "runtime_ra1/transport.py": "86de940e929cfac160f7742625c2da0821ba18d0bbb2a742bb798dc244af1e82",
+    "runtime_ra1/transport_client.py": "358593b53d67dad3c223b1dbde2a4b32da948c5e63cff4ab4294a3c375926ff5"
+  }
+}
