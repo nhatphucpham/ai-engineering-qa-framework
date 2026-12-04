@@ -1,0 +1,144 @@
+{
+  "version": "ra1-s11a-review-1",
+  "status": "DONE",
+  "verdict": "CLEAN",
+  "scope": "actual I01 three ports only; full 24 remaining rows and product gates OPEN",
+  "baseline": "af11cf2bc08d8a0bb2919d6cf3f02a0af44601c6",
+  "reviewer": {
+    "agent": "/root/review_ra1",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "high",
+    "independent": true
+  },
+  "currentCampaign": "s11a-20261203-r6.json",
+  "currentSnapshot": "snapshot-r15.json",
+  "rounds": [
+    {
+      "round": "initial implementation/R2",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "S11A-R001",
+        "S11A-R002",
+        "S11A-R003",
+        "S11A-R004",
+        "S11A-R005"
+      ]
+    },
+    {
+      "round": "R6 independent review",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "S11A-R006"
+      ],
+      "evidence": "R6 PASS3/93.680s/202 pins/DBSTOPPED; R001–R005 source remediation reviewed; delivery verifier conflicted with pending overlay status."
+    },
+    {
+      "round": "R6 reviewer recheck of S11A-R006 fix",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "S11A-R006"
+      ]
+    },
+    {
+      "round": "R6 independent final source/runtime review",
+      "verdict": "CLEAN",
+      "evidence": "Independent high reasoning review confirmed R001–R006 closed on exact current working tree at baseline af11cf2; R6 PASS3/202 source pins before=after/DB STOPPED. Delivery snapshot and audits remain administrative."
+    },
+    {
+      "round": "delivery audit R3",
+      "verdict": "FINDINGS",
+      "findingIds": [
+        "S11A-R007"
+      ],
+      "evidence": "Capture verifier demanded .gitattributes rule for the snapshot file being created, an impossible recursive prerequisite."
+    },
+    {
+      "round": "S11-A exact delivery snapshot",
+      "verdict": "CLEAN",
+      "evidence": "snapshot-r8.json capture PASS; independent reviewer confirmed R001-R007 fixes. Full package still requires no-capture MATCH and staged raw-byte delivery rounds."
+    },
+    {
+      "round": "delivery audit R4 self-reference correction",
+      "verdict": "CLEAN",
+      "findingIds": [
+        "S11A-R007"
+      ],
+      "evidence": "snapshot-r11.json capture PASS with 31-file payload; no-capture verification PASS/MATCH; git diff --check PASS. S11A-R007 is closed for capture and no-capture self-reference."
+    },
+    {
+      "round": "final exact staged delivery review",
+      "verdict": "CLEAN",
+      "findingIds": [
+        "S11A-R008",
+        "S11A-R009"
+      ],
+      "evidence": "Independent reviewer /root/s11a_review confirmed exact staged package CLEAN in two consecutive rounds on unchanged tree; all 35 snapshot-r15 payload entries independently matched staged blob byte lengths and SHA256. Capture/no-capture, diff checks and R008/R009 closure verified. Scope excludes full RA1/product gates."
+    }
+  ],
+  "findings": [
+    {
+      "id": "S11A-R001",
+      "status": "CLOSED",
+      "issue": "Actual R1 exposed missing management routing in frozen S10 pipeline authority",
+      "fix": "New IntegrationAuthority composes existing Management without relaxing client or modifying frozen source",
+      "verification": "Independent reviewer confirmed current source/runtime fix."
+    },
+    {
+      "id": "S11A-R002",
+      "status": "CLOSED",
+      "issue": "Collector echoed server-authored expected envelope",
+      "fix": "Collector independently reads pinned raw fixture sources, hashes/rebuilds closed record/job and constructs imported envelope from actual claim inputDigest",
+      "verification": "Independent reviewer confirmed current source/runtime fix."
+    },
+    {
+      "id": "S11A-R003",
+      "status": "CLOSED",
+      "issue": "Missing independent frame/issuance/original observation/account and run lineage oracle",
+      "fix": "Independent named-port frame encoding and exact hashes/bytes/receipt/release/owner/offer/invocation, source/enrollment/sink digest, account vector/stage deltas, packet/record/observation/assessment/publication/report/event links",
+      "verification": "Independent reviewer confirmed current source/runtime fix."
+    },
+    {
+      "id": "S11A-R004",
+      "status": "CLOSED",
+      "issue": "Incomplete actual raw input and acceptance pins",
+      "fix": "Added raw fixture tree, acceptance document and immutable matrix to pre-effect, childprelistener and before/after pins",
+      "verification": "Independent reviewer confirmed current source/runtime fix."
+    },
+    {
+      "id": "S11A-R005",
+      "status": "CLOSED",
+      "issue": "Negativecases used separate frozenS9 validator",
+      "fix": "Use exact production TLSclient validator on actualreceivedframes and compare allthree actualprovenances/fixtureID",
+      "verification": "Independent reviewer confirmed current source/runtime fix."
+    },
+    {
+      "id": "S11A-R006",
+      "status": "CLOSED",
+      "issue": "Delivery verifier demanded I01 PASS before review closure and did not bind overlay rows to current reviewed campaign.",
+      "fix": "Verifier now checks overlay-to-campaign and I01 port references; promote statuses only after CLEAN.",
+      "verification": "Independent reviewer confirmed current source/runtime fix."
+    },
+    {
+      "id": "S11A-R007",
+      "status": "CLOSED",
+      "issue": "Verifier required current exclusive capture path in the attributes append before capture.",
+      "fix": "Exclude only current capture path from attributes_required while retaining it in exact new-file scope and payload.",
+      "verification": "Independent reviewer confirmed current source/runtime fix."
+    },
+    {
+      "id": "S11A-R008",
+      "status": "CLOSED",
+      "issue": "Review ledger claimed DONE/CLEAN while latest delivery round remained PENDING and lacked snapshot-r11/no-capture/diff-check evidence.",
+      "fix": "Recorded current snapshot-r11 PASS, exact no-capture MATCH, and diff-check PASS in the final delivery round; aligned ledger state.",
+      "verification": "Closed; independent final reviewer confirmed coherent separate runtime/source DONE+CLEAN and delivery DONE after exact staged audit."
+    },
+    {
+      "id": "S11A-R009",
+      "status": "CLOSED",
+      "issue": "Per-snapshot attributes omitted the current snapshot, allowing Git autocrlf warning and possible future checkout hash drift.",
+      "fix": "Replace per-snapshot attributes with one scoped snapshot-r*.json byte-preserving rule and teach the verifier to require that exact rule.",
+      "verification": "Closed; independent final reviewer confirmed scoped snapshot wildcard and independently matched all 35 payload entries to staged blobs."
+    }
+  ],
+  "deliveryStatus": "DONE"
+}

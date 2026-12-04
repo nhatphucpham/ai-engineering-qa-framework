@@ -1,0 +1,125 @@
+{
+  "version": "ra1-s11a-snapshot-1",
+  "status": "FAIL",
+  "baselineFiles": 1081,
+  "unchangedFiles": 1078,
+  "bytePreservingEdits": [
+    ".gitattributes",
+    "docs/DECISION-LOG.md",
+    "docs/IMPLEMENTATION-PLAN.md"
+  ],
+  "campaignSourcePins": 202,
+  "regressionTests": 99,
+  "runtimeAcceptanceCasesExecuted": 3,
+  "runtimeAcceptanceCasesNotRun": 24,
+  "databaseFinalStatus": "STOPPED",
+  "links": 17,
+  "payload": {
+    ".gitattributes": {
+      "sha256": "955761b2ef373442714e94c51e05633c97f06eb86d6f296b3535137bd9bfa1bd",
+      "bytes": 83329
+    },
+    "docs/DECISION-LOG.md": {
+      "sha256": "c7462944624dcbb797416c993ae2e64bb1944d03f6db1b303781c7b299187d54",
+      "bytes": 79841
+    },
+    "docs/IMPLEMENTATION-PLAN.md": {
+      "sha256": "5c640375d5e43a37711c43270326b2e63cd522c4e738ba579f3ae8be3a0074dd",
+      "bytes": 61401
+    },
+    "docs/NEXT-SESSION-POST-RA1-S11A.md": {
+      "sha256": "19f0b9d787be217c9a1173b78216a7a5e3f3c597ddc9166077018d35be8c7081",
+      "bytes": 3359
+    },
+    "docs/RA1-S11A-RESULTS.md": {
+      "sha256": "7c772769ce42bf0aeef2842aca7ea6f942aa17c75c933979c3d7227ee78c93a7",
+      "bytes": 4868
+    },
+    "docs/ra1-s11a-results/acceptance-overlay.json": {
+      "sha256": "74a00a3503616496d454f0323834217542011e9e05cad16e6f0815a25accc98c",
+      "bytes": 2778
+    },
+    "docs/ra1-s11a-results/baseline.json": {
+      "sha256": "4caafe770e812b79ad02bd4f00c8290fb33669f937ecc1f2b908521e7ad0ebe1",
+      "bytes": 176409
+    },
+    "docs/ra1-s11a-results/regression-r1.json": {
+      "sha256": "f7e1c1a94bc043b7091199dab7b0f85fd4c5259624c8d882a090ea693c166dd1",
+      "bytes": 28055
+    },
+    "docs/ra1-s11a-results/regression.py": {
+      "sha256": "75c47cdeca867309cc108769c234a59e5588109e033ee837b499bc28c5162b00",
+      "bytes": 2048
+    },
+    "docs/ra1-s11a-results/s11a-20261203-r1.json": {
+      "sha256": "c262f51300dc5a2f962995f1545331cf9eb23b5b6f7a7b5d51a991b27915d31c",
+      "bytes": 40268
+    },
+    "docs/ra1-s11a-results/s11a-20261203-r2.json": {
+      "sha256": "b717347369e34fb1a7612ff95fd2543c7fa6f99757aaf6c713a0e4245c6e37b7",
+      "bytes": 92641
+    },
+    "docs/ra1-s11a-results/s11a-20261203-r3.json": {
+      "sha256": "6c379bbe24824f638b69eb43b3775ad1b09e148a12d32d1614c58080fe113580",
+      "bytes": 40209
+    },
+    "docs/ra1-s11a-results/s11a-20261203-r4.json": {
+      "sha256": "6f4ab1ebf3eea3af6bfbc579141cd47570ea4c8ff62c282a31967b51a66d0f2a",
+      "bytes": 99673
+    },
+    "docs/ra1-s11a-results/s11a-20261203-r5.json": {
+      "sha256": "ae72f0dc0993338247925feed8f4cf50a728d6d541dbb11ad649e989a5e85ad2",
+      "bytes": 45131
+    },
+    "docs/ra1-s11a-results/s11a-20261203-r6.json": {
+      "sha256": "9e67cace26043f9154042f4bcdfa9c8a15c72725c190c72f3e091f2d2a82878d",
+      "bytes": 192670
+    },
+    "docs/ra1-s11a-results/snapshot-r2.json": {
+      "sha256": "4f9d6b0ab31bc30132da43b42dd12e37d8b05a03e54b4ba8e99eddf301c0d82b",
+      "bytes": 4079
+    },
+    "docs/ra1-s11a-results/snapshot-r3.json": {
+      "sha256": "8f2a7534068c4985a45b48f906106b290d8be722eee3c959da4d40f1ab378d14",
+      "bytes": 4213
+    },
+    "docs/ra1-s11a-results/snapshot-r4.json": {
+      "sha256": "dc1150d10a9ce95e4adc3973e77af6301d1b4be6ee07043f7e0a0b44425d0311",
+      "bytes": 4313
+    },
+    "docs/ra1-s11a-results/verify.py": {
+      "sha256": "ca8f80deaafb8f05e63fc061d67e288785ca29c95189bece529e364d2dba3b5d",
+      "bytes": 9576
+    },
+    "runtime_ra1/integration_authority.py": {
+      "sha256": "4d4be27691ca3648e8ab220ce482f831f278e37ae05e4a21b375624845581056",
+      "bytes": 771
+    },
+    "spikes/p4d_ra1_s11a/__init__.py": {
+      "sha256": "2ba380dc10a2109866a2e6bc5a09486b5239c0d4618370a65626c61d0b84e163",
+      "bytes": 80
+    },
+    "spikes/p4d_ra1_s11a/actor.py": {
+      "sha256": "a7bb1f3cd6e832e3c811047d13ca564377d963406ec3cfe4dcb3b4d3cb98909d",
+      "bytes": 8864
+    },
+    "spikes/p4d_ra1_s11a/cases.py": {
+      "sha256": "e4d0222fc1772ab5faa5d91bc232c40654e240ab3dc87626d37ba824c83abed1",
+      "bytes": 20273
+    },
+    "spikes/p4d_ra1_s11a/run.py": {
+      "sha256": "58ae42f4a0e1abef2321cccfe3239e146b5ab756264eef9bce33659fea707c50",
+      "bytes": 6533
+    },
+    "spikes/p4d_ra1_s11a/server.py": {
+      "sha256": "c1b8a2f623ed047427ff079dd305cb0f5257c7651d3410bceb78d1f688c7bfcd",
+      "bytes": 11968
+    }
+  },
+  "failures": [
+    "exact new attributes"
+  ],
+  "fullP4D": "OPEN",
+  "productMilestones": "7/12",
+  "humanDecision": "pending"
+}
