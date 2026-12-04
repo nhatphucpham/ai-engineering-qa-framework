@@ -2,7 +2,7 @@
 
 ## Baseline and current result
 
-Continue from the latest pushed `master`; S13 code is based on S12 delivery `618f58d3b436e08dbac04cf3e74c4f8e8eff82ce`. S13 is DONE for its bounded assessor-epoch probe only: actual campaign PASS ×3 ports, DB STOPPED, 212 pins match current files, and source/post-effect/package reviews are CLEAN. `S13-PKG-R001` and `S13-PKG-R002` are CLOSED. Read [S13 results](RA1-S13-I02-EPOCH-RESULTS.md), [`i02-epoch-20261204-r1.json`](ra1-i02-results/i02-epoch-20261204-r1.json), and the S12 evidence/results before changing scope.
+Continue from latest pushed `master`, which includes S13 delivery commit `3a82a487195e6c0c8c9ad90d00891b47118ebc98`. Immediately after push, local and origin/master matched and the tree was clean; documentation follow-up commits may be present afterward. S13 is DONE for its bounded assessor-epoch probe only: actual campaign PASS ×3 ports, DB STOPPED, 212 pins match current files, and source/post-effect/package reviews are CLEAN. `S13-PKG-R001` and `S13-PKG-R002` are CLOSED. Read [S13 results](RA1-S13-I02-EPOCH-RESULTS.md), [`i02-epoch-20261204-r1.json`](ra1-i02-results/i02-epoch-20261204-r1.json), and the S12 evidence/results before changing scope.
 
 S13 is one partial I02 slice: actual assessor service revocation after accepted assessment, then the assigned worker uses its valid lease and real accepted digest for receipt and submission attempts. Both are denied while acceptance remains and no report appears. Full I02 remains NOT_RUN; all 27 formal rows remain NOT_RUN. Do not add acceptance overlay PASS for either S12 or S13 partial probes.
 

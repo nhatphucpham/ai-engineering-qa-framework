@@ -1,6 +1,6 @@
 # Hiện hành -- RA1-S13 I02 assessor-epoch probe DONE (scoped), 04/12/2026
 
-Tiếp sau commit S12 `618f58d`/docs `35721b3`, thêm slice synthetic S13: kiểm actual service_revoke của intended assessor sau assessment_accept và chặn receipt/submit của assigned worker dưới lease cũ với accepted digest thật. R1 PASS ×3 ports, DB STOPPED, 212 source pins khớp; source/post-effect/package reviews CLEAN; `S13-PKG-R001/002` CLOSED. DONE chỉ cho bounded slice, không đổi formal matrix; cả27 rows vẫn NOT_RUN. Tiếp pin/mutation variants I02; không real provider/target hoặc tự đóng product/human gate.
+Tiếp sau commit S12 `618f58d`/docs `35721b3`, thêm slice synthetic S13: kiểm actual service_revoke của intended assessor sau assessment_accept và chặn receipt/submit của assigned worker dưới lease cũ với accepted digest thật. R1 PASS ×3 ports, DB STOPPED, 212 source pins khớp; source/post-effect/package reviews CLEAN; `S13-PKG-R001/002` CLOSED. Commit `3a82a48` đã push/remote khớp. DONE chỉ cho bounded slice, không đổi formal matrix; cả27 rows vẫn NOT_RUN. Tiếp pin/mutation variants I02; không real provider/target hoặc tự đóng product/human gate.
 
 # Hiện hành -- RA1-S12 I02 bounded probe slice, 04/12/2026
 

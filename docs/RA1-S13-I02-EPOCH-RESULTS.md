@@ -6,6 +6,8 @@
 
 Baseline: pushed commit `35721b391389bad09dc9b04b5af17e77499d5ff8`, which includes the prior S12 probe and handoff. The new versioned runner/source is [`spikes/p4d_ra1_s13_i02/`](../spikes/p4d_ra1_s13_i02/). It starts from a fresh isolated namespace per port and performs actual ordinary acceptance before revoking the intended assessor service.
 
+Delivery commit `3a82a487195e6c0c8c9ad90d00891b47118ebc98` is pushed to `origin/master`; local and remote hashes matched and the working tree was clean after push.
+
 ## Probe and observed result
 
 The assigned worker uses its original authenticated credential and lease, and the actual `assessmentDigest` returned by the assessor acceptance. After Admin `service_revoke` disables the assessor and advances its epoch, the worker attempts the private `reasoning_worker_receipt` followed by ordinary `worker_submit`. Both operations return `E_DENIED` for `local_host`, `openai`, and `anthropic`.

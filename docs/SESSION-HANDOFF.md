@@ -1,6 +1,6 @@
 # Hiện hành — RA1-S13 I02 assessor-epoch slice DONE (scoped), 04/12/2026
 
-Từ master `35721b3`, S13 actual R1 PASS ×3 ports, DB STOPPED, 212 pins unchanged; source/post-effect/package review CLEAN; `S13-PKG-R001/002` CLOSED. Code ở `spikes/p4d_ra1_s13_i02/`, evidence `docs/ra1-i02-results/i02-epoch-20261204-r1.json`, [results](RA1-S13-I02-EPOCH-RESULTS.md), [handoff](NEXT-SESSION-POST-RA1-S13-I02.md). DONE chỉ cho bounded slice; chưa commit/push ở checkpoint. Tất cả27 formal rows vẫn NOT_RUN; tiếp pin variants I02.
+Từ baseline `35721b3`, S13 actual R1 PASS ×3 ports, DB STOPPED, 212 pins unchanged; source/post-effect/package review CLEAN; `S13-PKG-R001/002` CLOSED. Commit `3a82a487195e6c0c8c9ad90d00891b47118ebc98` đã push và remote khớp; tree sạch sau push. Code ở `spikes/p4d_ra1_s13_i02/`, evidence `docs/ra1-i02-results/i02-epoch-20261204-r1.json`, [results](RA1-S13-I02-EPOCH-RESULTS.md), [handoff](NEXT-SESSION-POST-RA1-S13-I02.md). DONE chỉ cho bounded slice. Tất cả27 formal rows vẫn NOT_RUN; tiếp pin variants I02.
 
 # Hiện hành — tiếp sau RA1-S12 I02 probe slice, 04/12/2026
 
