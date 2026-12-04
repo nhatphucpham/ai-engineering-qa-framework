@@ -1,3 +1,7 @@
+# Hiện hành -- RA1-S13 I02 assessor-epoch probe DONE (scoped), 04/12/2026
+
+Tiếp sau commit S12 `618f58d`/docs `35721b3`, thêm slice synthetic S13: kiểm actual service_revoke của intended assessor sau assessment_accept và chặn receipt/submit của assigned worker dưới lease cũ với accepted digest thật. R1 PASS ×3 ports, DB STOPPED, 212 source pins khớp; source/post-effect/package reviews CLEAN; `S13-PKG-R001/002` CLOSED. DONE chỉ cho bounded slice, không đổi formal matrix; cả27 rows vẫn NOT_RUN. Tiếp pin/mutation variants I02; không real provider/target hoặc tự đóng product/human gate.
+
 # Hiện hành -- RA1-S12 I02 bounded probe slice, 04/12/2026
 
 Theo quyền tiếp tục và commit/push theo từng PASS+CLEAN slice, thực hiện một slice synthetic hẹp từ baseline S11-A `bcb3098`. Chọn actual audience/wrong-target denials và post-acceptance gateway revocation trên ba port để kiểm read boundary và lease cũ; chưa đủ matrix I02 nên không đổi original acceptance group status. R3 PASS, reviewer CLEAN cho slice, DB STOPPED, 207 source pins unchanged; R1/R2 ERROR giữ nguyên. [Results](RA1-S12-I02-PROBE-RESULTS.md), [handoff](NEXT-SESSION-POST-RA1-S12-I02.md). Cả 27 formal matrix rows, bao gồm ba I02 port rows, vẫn NOT_RUN; R3 có 24 formal rows ngoài slice. 7/12 và product/human gates OPEN. Tiếp phần I02 còn thiếu; không real provider/account/project/key, install/pilot/publish hoặc tự duyệt human/stack/target.

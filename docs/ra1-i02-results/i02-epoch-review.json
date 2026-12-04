@@ -1,0 +1,73 @@
+{
+  "version": "review-record-1.0.0",
+  "scope": "RA1-S13 I02 post-acceptance assessor-service revocation and epoch-fence probe only",
+  "baseline": "35721b391389bad09dc9b04b5af17e77499d5ff8",
+  "reviewer": "/root/s11a_review",
+  "rounds": [
+    {
+      "round": "pre-effect-source-review",
+      "verdict": "CLEAN",
+      "review": "Confirmed service_revoke disables and increments epoch; pinned assessor authority is checked by worker receipt/publication. S13 uses assigned worker credentials/lease and actual accepted digest. No DB/campaign run."
+    },
+    {
+      "round": "post-effect-campaign-review",
+      "verdict": "CLEAN",
+      "review": "Independently verified three PARTIAL_GROUP PASS rows, 212 before/after/current pins, assessor revoke, E_DENIED receipt and submit, accepted assessment retained, analyzing state, zero report/publication/report_ready, and safe Viewer authority=false metadata. S12 history and full 27-row NOT_RUN matrix preserved. No DB rerun."
+    },
+    {
+      "round": "delivery-package-1",
+      "verdict": "FINDINGS",
+      "findingIds": ["S13-PKG-R001"],
+      "review": "Found one stale handoff sentence that described the CLEAN post-effect review as pending; other checked package statuses were consistent. No DB/campaign run."
+    },
+    {
+      "round": "delivery-package-2",
+      "verdict": "CLEAN",
+      "closedFindingIds": ["S13-PKG-R001"],
+      "review": "Confirmed finding fix, consistent review/status statements, scope limits, source/evidence links, S13-only attributes, preservation, and all 27 formal rows NOT_RUN. No DB/campaign run."
+    },
+    {
+      "round": "delivery-package-3",
+      "verdict": "FINDINGS",
+      "findingIds": ["S13-PKG-R002"],
+      "review": "The final staged diff check found a blank line at EOF in the new results document; this is fixed and awaiting exact staged re-review."
+    },
+    {
+      "round": "delivery-package-4",
+      "verdict": "CLEAN",
+      "closedFindingIds": ["S13-PKG-R002"],
+      "review": "Confirmed one final LF, clean staged and working diff checks, consistent pending-before-closure status statements, and all 27 formal rows NOT_RUN. No DB/campaign run."
+    }
+  ],
+  "findings": [
+    {
+      "id": "S13-PKG-R001",
+      "severity": "P2",
+      "location": "docs/NEXT-SESSION-POST-RA1-S13-I02.md:5",
+      "problem": "Handoff called the already-CLEAN post-effect review pending.",
+      "fix": "State post-effect CLEAN and delivery-package review pending.",
+      "status": "CLOSED"
+    },
+    {
+      "id": "S13-PKG-R002",
+      "severity": "P2",
+      "location": "docs/RA1-S13-I02-EPOCH-RESULTS.md:24",
+      "problem": "Staged diff check reported a new blank line at EOF.",
+      "fix": "Remove the extra trailing blank line and retain one final LF.",
+      "status": "CLOSED"
+    }
+  ],
+  "checks": {
+    "campaign": "PASS for bounded S13 slice; 3 ports; DB final STOPPED",
+    "input_pins": "212 of 212 match before, after, and current files",
+    "acceptance_matrix": "All 27 formal rows remain NOT_RUN",
+    "S12_history": "R1/R2 ERROR and R3 partial PASS preserved",
+    "git_diff_check": "PASS"
+  },
+  "status": "DONE for bounded S13 assessor-epoch probe slice only",
+  "limitations": [
+    "S13 tests service revoke's simultaneous disable and epoch increment; it does not isolate those effects.",
+    "All other I02 pin variants and all other formal acceptance groups remain NOT_RUN.",
+    "No database rerun occurred during either review."
+  ]
+}
