@@ -2,7 +2,7 @@
 
 ## Baseline and delivered scope
 
-Start from pushed S11-A commit `bcb3098614a895c0dc41b056768b6aa6732f3f5a`. The S12 probe slice is recorded in [`RA1-S12-I02-PROBE-RESULTS.md`](RA1-S12-I02-PROBE-RESULTS.md); final actual campaign R3 PASS, independent review CLEAN for the exact bounded scope. R1/R2 ERROR evidence is preserved. The source is `spikes/p4d_ra1_s12_i02/`; campaign command:
+Start from the latest pushed `master`, which includes S12 delivery commit `618f58d3b436e08dbac04cf3e74c4f8e8eff82ce`. Immediately after that push, local HEAD and `origin/master` matched and the tree was clean; documentation follow-up commits may be present afterward. S11-A commit `bcb3098614a895c0dc41b056768b6aa6732f3f5a` remains the implementation baseline. The S12 probe slice is recorded in [`RA1-S12-I02-PROBE-RESULTS.md`](RA1-S12-I02-PROBE-RESULTS.md); final actual campaign R3 PASS, independent review CLEAN for the exact bounded scope. R1/R2 ERROR evidence is preserved. The source is `spikes/p4d_ra1_s12_i02/`; campaign command:
 
 ```powershell
 py -3 -B -m spikes.p4d_ra1_s12_i02.run i02-20261204-rN.json
@@ -22,5 +22,3 @@ Continue I02 coverage across candidate/receipt/acceptance/worker/submit authorit
 - The user requested hourly continuation after reset. Use the existing heartbeat; do not spend a reset credit.
 - Keep data synthetic. Do not contact real providers/accounts/projects/keys, install, pilot, publish, or self-approve human/stack/target gates.
 - Product progress remains 7/12; full S5, RA1, P3-B, P4-D, P4-E, P5, P6, and human gates stay open.
-
-\n

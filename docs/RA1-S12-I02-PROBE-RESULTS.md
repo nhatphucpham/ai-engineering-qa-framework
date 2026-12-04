@@ -4,6 +4,8 @@
 
 **DONE for this bounded probe slice — actual campaign PASS and independent review CLEAN.** This does not complete I02 or RA1. The original acceptance definition remains unchanged: all 27 formal matrix rows, including the three I02 port rows, remain `NOT_RUN`; R3 has three `PARTIAL_GROUP` probe rows plus 24 other formal rows remaining.
 
+Delivery commit `618f58d3b436e08dbac04cf3e74c4f8e8eff82ce` was pushed to `origin/master`; local HEAD and remote branch matched after push, and the working tree was clean.
+
 Baseline: `bcb3098614a895c0dc41b056768b6aa6732f3f5a` (S11-A I01 actual delivery). The new versioned implementation is under [`spikes/p4d_ra1_s12_i02/`](../spikes/p4d_ra1_s12_i02/). It uses three separate synthetic ports: `local_host`, `openai`, and `anthropic`.
 
 ## Scope exercised
@@ -23,5 +25,3 @@ The campaign explicitly labels `acceptanceGroupStatus: NOT_RUN`, each check as `
 ## Limits and next work
 
 Continue the omitted I02 variants from [`NEXT-SESSION-POST-RA1-S12-I02.md`](NEXT-SESSION-POST-RA1-S12-I02.md). Preserve the original acceptance file and failed campaign artifacts. Do not infer full I02, full RA1, product readiness, or human approval from this result. The experiment remains synthetic and local; no real provider, account, project, key, pilot, installation, or publication was used.
-
-\n

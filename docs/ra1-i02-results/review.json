@@ -23,6 +23,11 @@
       "round": "staged-preservation-review",
       "verdict": "CLEAN",
       "review": "Reviewed the exact 15-file staged set, S12-only exact-path .gitattributes rules, byte equality between worktree and index, diff check, EOF cleanup, and unchanged campaign classifications. No DB/campaign run."
+    },
+    {
+      "round": "post-push-documentation-correction",
+      "verdict": "CLEAN",
+      "review": "Verified S12 commit/remote hash statements and corrected the next-session handoff to start from latest pushed master without making a self-referential HEAD claim. Confirmed real LF EOF and git diff check; no DB/campaign run."
     }
   ],
   "findings": [],
