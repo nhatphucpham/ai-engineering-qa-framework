@@ -1,3 +1,7 @@
+# Hiện hành — tiếp sau RA1-S12 I02 probe slice, 04/12/2026
+
+S12 hoàn tất bounded audience/wrong-target và post-acceptance revoke probe slice từ baseline `bcb3098`. Xem [kết quả](RA1-S12-I02-PROBE-RESULTS.md) và [bàn giao tiếp](NEXT-SESSION-POST-RA1-S12-I02.md). Campaign R3 actual PASS ×3 ports; DB STOPPED; reviewer CLEAN cho scope hẹp; R1/R2 lỗi được bảo toàn. Cả 27 formal matrix rows (gồm ba I02 port rows) vẫn NOT_RUN; R3 còn 24 formal rows ngoài slice. Tiếp matrix I02 chưa phủ; giữ synthetic và không đóng product/human gates.
+
 # Bàn giao sang session mới — 24/11/2026
 
 Năm commit HC1/S4-F/M50 đã push thành công; local HEAD và origin/master cùng **019692b688737340790722474d36b1e264aa9937**, workspace sạch trước khi viết bàn giao. Tiến độ **7/12 ≈ 58,3%**; P4-A/B/C DONE/CLEAN, P3-B/P4-D/P4-E/P5/P6 còn mở.

@@ -1,3 +1,7 @@
+# Hiện hành -- RA1-S12 I02 bounded probe slice, 04/12/2026
+
+S11-A baseline `bcb3098` đã push. S12 audience/wrong-target + post-acceptance gateway-revoke probe slice: actual R3 PASS trên local_host/openai/anthropic (17 unique denied probes/port, accepted assessment giữ nguyên, worker receipt/submit sau revoke E_DENIED, zero report/publication/report_ready); DB STOPPED, 207 source pins khớp before/after/current. Independent review CLEAN đúng slice. [Results](RA1-S12-I02-PROBE-RESULTS.md), [handoff](NEXT-SESSION-POST-RA1-S12-I02.md). R1/R2 ERROR được giữ nguyên. Chỉ bounded slice DONE; cả 27 formal matrix rows (gồm ba I02 port rows) vẫn NOT_RUN; R3 còn 24 formal rows ngoài slice. 7/12 và product/human gates OPEN. Tiếp các I02 pin/mutation variants còn thiếu; không sửa acceptance gốc hoặc claim full RA1.
+
 # Hiện hành -- RA1-S11-A actual I01, 04/12/2026
 
 I01×3 actual PASS3, R6 source review CLEAN; delivery package audits pending. 24 I/A NOTRUN; product 7/12 and human gates OPEN. See docs/RA1-S11A-RESULTS.md and docs/NEXT-SESSION-POST-RA1-S11A.md.

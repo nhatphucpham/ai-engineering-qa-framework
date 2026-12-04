@@ -1,0 +1,42 @@
+{
+  "version": "review-record-1.0.0",
+  "scope": "RA1-S12 I02 audience, wrong-target, and post-acceptance revocation probe slice only",
+  "baseline": "bcb3098614a895c0dc41b056768b6aa6732f3f5a",
+  "reviewer": "/root/s11a_review",
+  "rounds": [
+    {
+      "round": "actual-r3-source-and-evidence",
+      "verdict": "CLEAN",
+      "review": "Independent review confirmed 17 unique denied probes per port, state equality checks, safe Viewer metadata, no candidate packet body, and all 207 source pins matched before/after/current."
+    },
+    {
+      "round": "delivery-package-1",
+      "verdict": "CLEAN",
+      "review": "Reviewed current source, R1/R2/R3 evidence, results, handoff and current status entries. Confirmed partial scope, error history preservation, frozen 27-row matrix unchanged, no overclaim, and no database execution."
+    },
+    {
+      "round": "delivery-package-2",
+      "verdict": "CLEAN",
+      "review": "Rechecked source invariants, campaign evidence, failure artifacts, delivery docs and handoff. No finding reopened or new issue; R3 remains a three-row PARTIAL_GROUP PASS, all 27 formal rows remain NOT_RUN, and R1/R2 remain ERROR."
+    },
+    {
+      "round": "staged-preservation-review",
+      "verdict": "CLEAN",
+      "review": "Reviewed the exact 15-file staged set, S12-only exact-path .gitattributes rules, byte equality between worktree and index, diff check, EOF cleanup, and unchanged campaign classifications. No DB/campaign run."
+    }
+  ],
+  "findings": [],
+  "checks": {
+    "i02_20261204_r1": "ERROR preserved; database STOPPED; not a completed check",
+    "i02_20261204_r2": "ERROR preserved; database STOPPED; not a completed check",
+    "i02_20261204_r3": "PASS for partial probe slice; database STOPPED; 3 PARTIAL_GROUP rows; 24 other formal rows remain",
+    "input_pins": "207 of 207 match after-run pins and current file hashes",
+    "git_diff_check": "PASS"
+  },
+  "status": "DONE for bounded probe slice only",
+  "limitations": [
+    "All 27 original formal acceptance rows remain NOT_RUN.",
+    "The remaining I02 variants and full RA1/product/human gates remain open.",
+    "No database rerun was part of either delivery-package review."
+  ]
+}

@@ -772,3 +772,7 @@
 /spikes/p4d_ra1_s11a/run.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /spikes/p4d_ra1_s11a/server.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /docs/ra1-s11a-results/snapshot-r*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/RA1-S12-I02-PROBE-RESULTS.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/NEXT-SESSION-POST-RA1-S12-I02.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/docs/ra1-i02-results/* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/spikes/p4d_ra1_s12_i02/* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

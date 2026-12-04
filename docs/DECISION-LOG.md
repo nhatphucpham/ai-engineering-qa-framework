@@ -1,3 +1,7 @@
+# Hiện hành -- RA1-S12 I02 bounded probe slice, 04/12/2026
+
+Theo quyền tiếp tục và commit/push theo từng PASS+CLEAN slice, thực hiện một slice synthetic hẹp từ baseline S11-A `bcb3098`. Chọn actual audience/wrong-target denials và post-acceptance gateway revocation trên ba port để kiểm read boundary và lease cũ; chưa đủ matrix I02 nên không đổi original acceptance group status. R3 PASS, reviewer CLEAN cho slice, DB STOPPED, 207 source pins unchanged; R1/R2 ERROR giữ nguyên. [Results](RA1-S12-I02-PROBE-RESULTS.md), [handoff](NEXT-SESSION-POST-RA1-S12-I02.md). Cả 27 formal matrix rows, bao gồm ba I02 port rows, vẫn NOT_RUN; R3 có 24 formal rows ngoài slice. 7/12 và product/human gates OPEN. Tiếp phần I02 còn thiếu; không real provider/account/project/key, install/pilot/publish hoặc tự duyệt human/stack/target.
+
 # Hiện hành -- RA1-S11-A actual I01, 04/12/2026
 
 I01×3 actual PASS3, R6 source review CLEAN; delivery package audits pending. 24 I/A NOTRUN; product 7/12 and human gates OPEN. See docs/RA1-S11A-RESULTS.md and docs/NEXT-SESSION-POST-RA1-S11A.md.
